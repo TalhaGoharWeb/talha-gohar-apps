@@ -1,10 +1,11 @@
-# Talha Gohar Apps — personal app store (v1.4.5)
+# Talha Gohar Apps — personal app store (v1.4.6)
 
-**Status:** v1.4.5 built, verified and **released 2026-11-30**:
-package `com.gohar.store` v1.4.5 (code 24), targetSdk 36, minSdk 26.
-Featured hero now scrolls with the app list (header item, was fixed);
-"Show featured app" restore fixed (switches to Discover, clears search);
-dismiss is now per featured app.
+**Status:** v1.4.6 built, verified and **released 2026-11-30**:
+package `com.gohar.store` v1.4.6 (code 25), targetSdk 36, minSdk 26.
+Manifest `<queries>` now lists all 9 catalogue apps, so installed apps
+show Update instead of Install on Android 11+; a stale cached download
+is no longer offered for install (`isDownloaded()` requires the saved
+versionCode to match the current one).
 In-app self-update (checks `store-version.json` on launch / "Check for
 updates", downloads its own APK from R2, verifies SHA-256, installs
 from inside the app; all updates optional). Verified:
