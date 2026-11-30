@@ -308,12 +308,12 @@
           "comingSoonUr": null
     },
     {
-      "apkUrl": "https:\/\/pub-17ed341908884a34a96da28d59eaddf8.r2.dev/mizan-as-sarf-v1.0.4-release.apk",
+      "apkUrl": "https:\/\/pub-17ed341908884a34a96da28d59eaddf8.r2.dev/mizan-as-sarf-v1.0.5-release.apk",
       "category": "Education",
       "categoryUr": "تعلیم",
       "comingSoonUr": null,
-      "description": "Meezan as-Sarf is a complete Arabic morphology companion, offline on your phone. Type any root and get its full conjugation — 43 tables covering past, present, imperative, prohibition and derived nouns. Sarf saghir and kabir, as tables or cards, with or without diacritics, with an Urdu translation for every form. Plus a 2,680-entry masadir lexicon, 42 verb patterns, grammar rules with explanations, and PDF / image export. No internet, no account needed.",
-      "descriptionUr": "میزان الصرف عربی صرف کا مکمل ساتھی ہے، اب آپ کے فون پر، بغیر انٹرنیٹ کے۔ کسی بھی فعل کا مادہ لکھیں، میزان الصرف اس کی پوری گردان بنا دیتا ہے — ماضی، مضارع، امر، نہی اور اسمائے مشتقہ کی 43 گردانیں۔ صرفِ صغیر اور صرفِ کبیر، جدول یا کارڈ کی صورت میں، اعراب کے ساتھ یا بغیر، اور ہر صورت کا اردو ترجمہ ساتھ۔ ساتھ میں 2,680 مصادر کی فہرست، 42 ابواب، صرفی قواعد اور تعلیل — اور ہر گردان PDF یا تصویر کی صورت میں برآمد کر کے شیئر کی جا سکتی ہے۔ عربی کے طالب علم، مدرس اور محقق کے لیے — سب کچھ آف لائن، بغیر کسی اکاؤنٹ کے۔",
+      "description": "Meezan as-Sarf is a complete Arabic morphology companion, offline on your phone. Type any root and get its full conjugation — 43 tables covering past, present, imperative, prohibition and derived nouns. Sarf saghir and kabir, as tables or cards, with or without diacritics, with an Urdu translation for every form. Plus a 2,925-entry masadir lexicon, 42 verb patterns, grammar rules with explanations, and PDF / image export. No internet, no account needed.",
+      "descriptionUr": "میزان الصرف عربی صرف کا مکمل ساتھی ہے، اب آپ کے فون پر، بغیر انٹرنیٹ کے۔ کسی بھی فعل کا مادہ لکھیں، میزان الصرف اس کی پوری گردان بنا دیتا ہے — ماضی، مضارع، امر، نہی اور اسمائے مشتقہ کی 43 گردانیں۔ صرفِ صغیر اور صرفِ کبیر، جدول یا کارڈ کی صورت میں، اعراب کے ساتھ یا بغیر، اور ہر صورت کا اردو ترجمہ ساتھ۔ ساتھ میں 2,925 مصادر کی فہرست، 42 ابواب، صرفی قواعد اور تعلیل — اور ہر گردان PDF یا تصویر کی صورت میں برآمد کر کے شیئر کی جا سکتی ہے۔ عربی کے طالب علم، مدرس اور محقق کے لیے — سب کچھ آف لائن، بغیر کسی اکاؤنٹ کے۔",
       "developer": "Muhammad Talha Bin Fareed",
       "featured": false,
       "iconColor": "#0F5B55",
@@ -334,16 +334,16 @@
         "https:\/\/raw.githubusercontent.com/TalhaGoharWeb/talha-gohar-apps/main/screenshots/mizan-as-sarf/06-qawaid.jpg",
         "https:\/\/raw.githubusercontent.com/TalhaGoharWeb/talha-gohar-apps/main/screenshots/mizan-as-sarf/07-settings.jpg"
       ],
-      "sizeBytes": 66409508,
+      "sizeBytes": 67174700,
       "tagline": "Arabic morphology, fully conjugated — offline.",
       "taglineUr": "عربی صرف، مکمل گردان — آف لائن۔",
-      "versionCode": 5,
-      "versionName": "1.0.4",
+      "versionCode": 6,
+      "versionName": "1.0.5",
       "whatsNew": [
-        "Redesigned gardan cards, correct Urdu translation for every form, and a new live splash that opens right on every screen."
+        "Compare two verbs side by side, analyse any root, and instant response on every button tap."
       ],
       "whatsNewUr": [
-        "گردانوں کے کارڈ نئے انداز میں، ہر صورت کا درست اردو ترجمہ، اور ہر اسکرین پر کھلنے والا نیا اسپلش"
+        "دو فعلوں کا موازنہ، جڑ کا تجزیہ، اور بٹن دبانے پر فوری ردعمل"
       ]
     }
   ],
