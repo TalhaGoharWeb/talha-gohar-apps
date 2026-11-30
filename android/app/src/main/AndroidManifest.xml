@@ -21,6 +21,13 @@
         <package android:name="com.talhagohar.kisandost" />
         <package android:name="com.talhagohar.malikiprayertimes" />
         <package android:name="com.talhagohar.meraroznamcha" />
+        <!-- v1.4.6: these three catalogue packages were missing, so
+             getPackageInfo() threw for them and the store could never
+             see them as installed (no Open, no Update — always
+             Install, and a stale cached APK was offered instead). -->
+        <package android:name="com.talhagohar.sarf_tool_app" />
+        <package android:name="com.talhagohar.malikibooks.admin" />
+        <package android:name="com.talhagohar.matnakhdari" />
     </queries>
 
     <application

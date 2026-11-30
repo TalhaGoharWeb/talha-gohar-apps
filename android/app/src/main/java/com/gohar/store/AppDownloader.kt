@@ -119,9 +119,18 @@ object AppDownloader {
         state(context, appId) == DownloadState.DOWNLOADING
 
     /** A finished download is only "downloaded" when the final APK
-     * file is actually there. */
+     * file is actually there AND it is the current version. A COMPLETE
+     * download for an older versionCode is stale, not downloaded:
+     * treating it as downloaded offered the old APK for install
+     * (v1.4.6). Pure check — no file deletion here: isDownloaded is
+     * called from stateFor and the self-update dialog, so it must stay
+     * side-effect free. The stale file is deleted by start() when the
+     * fresh download begins (saved vc != current versionCode), and
+     * READY_TO_INSTALL is unreachable for a stale file because this
+     * returns false for it. */
     fun isDownloaded(context: Context, app: StoreApp): Boolean {
         if (state(context, app.id) != DownloadState.COMPLETE) return false
+        if (prefs(context).getLong("vc_${app.id}", -1) != app.versionCode) return false
         val file = apkFile(context, app)
         return file.exists() && file.length() > 0
     }
