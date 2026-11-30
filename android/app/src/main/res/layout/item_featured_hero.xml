@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Featured hero as a RecyclerView header item (v1.4.5): the card used
+     to be a fixed child of the content column above the list, so it ate
+     ~200dp permanently and never scrolled. It now rides position 0 of
+     the list and scrolls away with the apps. Same card design, same
+     view ids — MainActivity.bindHero binds it exactly as updateFeatured
+     used to bind the fixed card. -->
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/featuredCard"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="@dimen/content_margin"
+    android:layout_marginTop="12dp"
+    android:layout_marginEnd="@dimen/content_margin"
+    app:cardCornerRadius="24dp"
+    app:cardElevation="6dp"
+    app:strokeColor="?attr/colorOutlineVariant"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:id="@+id/featuredBackground"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/featured_label"
+            android:textAppearance="@style/TextAppearance.GoharStore.LabelM"
+            android:textColor="@color/gohar_gold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <!-- Real icon on top of the gradient letter tile. -->
+            <FrameLayout
+                android:layout_width="56dp"
+                android:layout_height="56dp">
+
+                <TextView
+                    android:id="@+id/featuredIcon"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:text="S"
+                    android:textColor="@android:color/white"
+                    android:textSize="26sp"
+                    android:textStyle="bold" />
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    app:cardBackgroundColor="@android:color/transparent"
+                    app:cardCornerRadius="18dp"
+                    app:cardElevation="0dp">
+
+                    <ImageView
+                        android:id="@+id/featuredIconImage"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:scaleType="centerCrop"
+                        android:visibility="gone" />
+
+                </com.google.android.material.card.MaterialCardView>
+            </FrameLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/featuredName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="@style/TextAppearance.GoharStore.Headline"
+                    android:textColor="@android:color/white" />
+
+                <TextView
+                    android:id="@+id/featuredTagline"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:textAppearance="@style/TextAppearance.GoharStore.BodyM"
+                    android:textColor="#DCE8F5" />
+
+                <TextView
+                    android:id="@+id/featuredMeta"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:textAppearance="@style/TextAppearance.GoharStore.BodyS"
+                    android:textColor="#AEC6DE" />
+
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/featuredButton"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/hero_button_height"
+                android:layout_weight="1"
+                android:text="@string/install"
+                android:textAppearance="@style/TextAppearance.GoharStore.LabelL"
+                app:backgroundTint="@color/btn_primary_fill"
+                app:cornerRadius="24dp"
+                android:textColor="@color/btn_primary_text" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/featuredDetailsButton"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/hero_button_height"
+                android:layout_marginStart="10dp"
+                android:layout_weight="1"
+                android:text="@string/view_details"
+                android:textAppearance="@style/TextAppearance.GoharStore.LabelL"
+                android:textColor="@android:color/white"
+                app:cornerRadius="24dp"
+                app:strokeColor="@android:color/white" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Dismiss: hides the hero until "Show featured app" in the drawer. -->
+    <ImageButton
+        android:id="@+id/featuredDismiss"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_gravity="top|end"
+        android:layout_margin="4dp"
+        android:background="@android:color/transparent"
+        android:contentDescription="@string/dismiss_featured"
+        android:src="@drawable/ic_close"
+        android:tint="@android:color/white" />
+</com.google.android.material.card.MaterialCardView>
