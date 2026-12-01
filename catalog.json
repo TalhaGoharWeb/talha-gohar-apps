@@ -308,7 +308,7 @@
           "comingSoonUr": null
     },
     {
-      "apkUrl": "https:\/\/pub-17ed341908884a34a96da28d59eaddf8.r2.dev/mizan-as-sarf-v1.0.5-release.apk",
+      "apkUrl": "https:\/\/pub-17ed341908884a34a96da28d59eaddf8.r2.dev/mizan-as-sarf-v1.0.6-release.apk",
       "category": "Education",
       "categoryUr": "تعلیم",
       "comingSoonUr": null,
@@ -334,16 +334,16 @@
         "https:\/\/raw.githubusercontent.com/TalhaGoharWeb/talha-gohar-apps/main/screenshots/mizan-as-sarf/06-qawaid.jpg",
         "https:\/\/raw.githubusercontent.com/TalhaGoharWeb/talha-gohar-apps/main/screenshots/mizan-as-sarf/07-settings.jpg"
       ],
-      "sizeBytes": 67174700,
+      "sizeBytes": 67784620,
       "tagline": "Arabic morphology, fully conjugated — offline.",
       "taglineUr": "عربی صرف، مکمل گردان — آف لائن۔",
-      "versionCode": 6,
-      "versionName": "1.0.5",
+      "versionCode": 7,
+      "versionName": "1.0.6",
       "whatsNew": [
-        "Compare two verbs side by side, analyse any root, and instant response on every button tap."
+        "Deeper ta'lil traces, gardans history, learning centre, scholar review panel, 2,915 Urdu meanings, and exports that save to Downloads."
       ],
       "whatsNewUr": [
-        "دو فعلوں کا موازنہ، جڑ کا تجزیہ، اور بٹن دبانے پر فوری ردعمل"
+        "گہری تعلیل، گردانوں کی تاریخ، سیکھنے کا مرکز، جائزہ پینل، 2,915 اردو معانی، اور ڈاؤن لوڈز میں محفوظ ہونے والی برآمدات۔"
       ]
     }
   ],
