@@ -308,7 +308,7 @@
           "comingSoonUr": null
     },
     {
-      "apkUrl": "https:\/\/pub-17ed341908884a34a96da28d59eaddf8.r2.dev/mizan-as-sarf-v1.0.6-release.apk",
+      "apkUrl": "https:\/\/pub-17ed341908884a34a96da28d59eaddf8.r2.dev/mizan-as-sarf-v1.0.7-release.apk",
       "category": "Education",
       "categoryUr": "تعلیم",
       "comingSoonUr": null,
@@ -334,16 +334,16 @@
         "https:\/\/raw.githubusercontent.com/TalhaGoharWeb/talha-gohar-apps/main/screenshots/mizan-as-sarf/06-qawaid.jpg",
         "https:\/\/raw.githubusercontent.com/TalhaGoharWeb/talha-gohar-apps/main/screenshots/mizan-as-sarf/07-settings.jpg"
       ],
-      "sizeBytes": 67784620,
+      "sizeBytes": 68112300,
       "tagline": "Arabic morphology, fully conjugated — offline.",
       "taglineUr": "عربی صرف، مکمل گردان — آف لائن۔",
-      "versionCode": 7,
-      "versionName": "1.0.6",
+      "versionCode": 8,
+      "versionName": "1.0.7",
       "whatsNew": [
-        "Deeper ta'lil traces, gardans history, learning centre, scholar review panel, 2,915 Urdu meanings, and exports that save to Downloads."
+        "AppBar title always visible, and masadir now sync daily from the server — new content arrives automatically when online, old content keeps working offline."
       ],
       "whatsNewUr": [
-        "گہری تعلیل، گردانوں کی تاریخ، سیکھنے کا مرکز، جائزہ پینل، 2,915 اردو معانی، اور ڈاؤن لوڈز میں محفوظ ہونے والی برآمدات۔"
+        "ایپ بار کا عنوان اب ہمیشہ نظر آتا ہے، اور مصادر اب سرور سے روزانہ تازہ ہوتے ہیں — انٹرنیٹ ہو تو نیا مواد خود آ جاتا ہے، ورنہ پرانا مواد ویسے ہی چلتا ہے۔"
       ]
     }
   ],
