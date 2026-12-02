@@ -492,6 +492,11 @@ class MainActivity : AppCompatActivity() {
             }
             buildChips()
             refreshList()
+            // Download counter (v1.4.7): fetch all counts once per
+            // catalogue load; DetailActivity reads the cache. A
+            // cached map answers with no network, so this is cheap
+            // on every reload.
+            DownloadCounts.fetchCounts()
         }
         // In-app self-update (v1.4.1): the store checks its own
         // version on every reload — cold start and manual "Check for

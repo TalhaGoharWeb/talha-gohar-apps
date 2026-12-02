@@ -326,6 +326,14 @@ object AppDownloader {
             persistProgress(context, app.id, downloaded, total)
             setState(context, app.id, outcome)
             notifyChanged(app.id)
+            // Download counter (v1.4.7): one completed APK download
+            // counts, nothing else — never on pause, cancel, or
+            // failure. Best-effort and fire-and-forget: it can never
+            // block or fail the download. The store's own self-update
+            // id is skipped inside recordDownload.
+            if (outcome == DownloadState.COMPLETE) {
+                DownloadCounts.recordDownload(app.id)
+            }
         }
     }
 

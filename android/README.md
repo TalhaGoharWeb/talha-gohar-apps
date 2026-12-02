@@ -1,11 +1,10 @@
-# Talha Gohar Apps — personal app store (v1.4.6)
+# Talha Gohar Apps — personal app store (v1.4.7)
 
-**Status:** v1.4.6 built, verified and **released 2026-11-30**:
-package `com.gohar.store` v1.4.6 (code 25), targetSdk 36, minSdk 26.
-Manifest `<queries>` now lists all 9 catalogue apps, so installed apps
-show Update instead of Install on Android 11+; a stale cached download
-is no longer offered for install (`isDownloaded()` requires the saved
-versionCode to match the current one).
+**Status:** v1.4.7 built, verified and **released 2026-12-02**:
+package `com.gohar.store` v1.4.7 (code 26), targetSdk 36, minSdk 26.
+Download counter on every app's detail page: a downloads chip fed by
+the store's own Cloudflare Pages Function + R2 JSON (`/api/downloads`);
+counts completed APK downloads only, starts at 0, never backfilled.
 In-app self-update (checks `store-version.json` on launch / "Check for
 updates", downloads its own APK from R2, verifies SHA-256, installs
 from inside the app; all updates optional). Verified:

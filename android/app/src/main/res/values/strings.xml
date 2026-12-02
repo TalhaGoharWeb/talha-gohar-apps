@@ -279,4 +279,5 @@
     <string name="apply_no_email_app">No email app found on this phone</string>
     <string name="apply_error_required">This field is required.</string>
     <string name="apply_error_whatsapp">Enter a valid WhatsApp number with country code, e.g. +92 3XX XXXXXXX.</string>
+    <string name="download_count">%1$s downloads</string>
 </resources>

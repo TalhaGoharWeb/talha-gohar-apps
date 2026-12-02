@@ -279,4 +279,5 @@
     <string name="apply_no_email_app">اس فون پر کوئی ای میل ایپ نہیں ملی</string>
     <string name="apply_error_required">یہ خانہ ضروری ہے۔</string>
     <string name="apply_error_whatsapp">صحیح واٹس ایپ نمبر لکھیں — ملک کے کوڈ کے ساتھ، جیسے +92 3XX XXXXXXX۔</string>
+    <string name="download_count">%1$s ڈاؤن لوڈ</string>
 </resources>

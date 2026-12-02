@@ -24,6 +24,9 @@ class DetailActivity : AppCompatActivity() {
     private lateinit var binding: ActivityDetailBinding
     private var app: StoreApp? = null
     private var screenshots: List<String> = emptyList()
+    /** Download-count fetch attempted once per detail page (v1.4.7):
+     * the 1.5 s poll only re-reads the cache, never the network. */
+    private var countsFetchTried = false
     private val pollHandler = Handler(Looper.getMainLooper())
     private val pollRunnable = object : Runnable {
         override fun run() {
@@ -120,6 +123,7 @@ class DetailActivity : AppCompatActivity() {
         binding.chipVersion.text = "v${app.versionName}"
         binding.chipSize.text = app.sizeLabel().ifEmpty { getString(R.string.size_unknown) }
         binding.chipCategory.text = app.displayCategory()
+        updateDownloadsChip()
         binding.bottomBarMeta.text = buildString {
             append("v${app.versionName}")
             if (app.sizeLabel().isNotEmpty()) append("  ·  ${app.sizeLabel()}")
@@ -226,9 +230,36 @@ class DetailActivity : AppCompatActivity() {
             .also { styleDialogButtons(it, destructive = true) }
     }
 
+    /** Download-count chip (v1.4.7): shown only when a count was
+     * actually fetched for this app — hidden on fetch failure, never
+     * a misleading 0 when offline. A genuine fetched 0 shows as
+     * "0 downloads". Numbers stay Latin (Phase 2 D16). The fetch is
+     * attempted once per detail page; the 1.5 s poll only re-reads
+     * the cache, never the network. */
+    private fun updateDownloadsChip() {
+        val app = app ?: return
+        val count = DownloadCounts.getCount(app.id)
+        if (count != null) {
+            binding.chipDownloads.visibility = View.VISIBLE
+            binding.chipDownloads.text = getString(
+                R.string.download_count,
+                java.text.NumberFormat.getInstance(java.util.Locale.US).format(count),
+            )
+            return
+        }
+        binding.chipDownloads.visibility = View.GONE
+        if (!countsFetchTried) {
+            countsFetchTried = true
+            DownloadCounts.fetchCounts {
+                if (!isFinishing && !isDestroyed) updateDownloadsChip()
+            }
+        }
+    }
+
     private fun refreshState() {
         val app = app ?: return
         val state = StoreActions.stateFor(this, app)
+        updateDownloadsChip()
         // The detail screen's button is the call to apply, not the
         // list's "Invite only" label — but only while the app is not
         // installed (an installed invite-only app just opens).
