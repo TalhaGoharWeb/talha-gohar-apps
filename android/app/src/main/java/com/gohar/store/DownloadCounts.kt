@@ -45,9 +45,12 @@ object DownloadCounts {
      * network call serves every waiter). Guarded by the object lock. */
     private val waiters = mutableListOf<(Map<String, Long>?) -> Unit>()
 
-    /** Cached count for one app, or null when unknown (never fetched
-     * or the fetch failed). Pure read — safe from the 1.5 s poll. */
-    fun getCount(appId: String): Long? = cache?.get(appId)
+    /** Cached count for one app. Null means only "unknown" (never
+     * fetched or the fetch failed); a missing key in a PRESENT cache
+     * means 0 — the endpoint only lists apps with at least one
+     * completed download, so every other app genuinely has 0.
+     * Pure read — safe from the 1.5 s poll. */
+    fun getCount(appId: String): Long? = cache?.let { it[appId] ?: 0L }
 
     /**
      * Fetch all counts on a background thread; the callback always

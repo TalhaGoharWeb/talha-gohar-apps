@@ -1,15 +1,20 @@
-# Talha Gohar Apps — personal app store (v1.4.7)
+# Talha Gohar Apps — personal app store (v1.4.8)
 
-**Status:** v1.4.7 built, verified and **released 2026-12-02**:
-package `com.gohar.store` v1.4.7 (code 26), targetSdk 36, minSdk 26.
-Download counter on every app's detail page: a downloads chip fed by
-the store's own Cloudflare Pages Function + R2 JSON (`/api/downloads`);
-counts completed APK downloads only, starts at 0, never backfilled.
+**Status:** v1.4.8 built, verified and **released 2026-12-02**:
+package `com.gohar.store` v1.4.8 (code 27), targetSdk 36, minSdk 26.
+Download counter on every app's detail page: a downloads chip on its
+own line below the version/size/category chips, fed by the store's own
+Cloudflare Pages Function + R2 JSON (`/api/downloads`); counts
+completed APK downloads only, starts at 0, never backfilled. v1.4.8
+fixes v1.4.7: a missing key in a fetched counts map now means 0
+(the endpoint only lists apps with ≥1 download), so every app shows
+its count, and the chip is no longer hidden off-screen in the
+scrolling chips row on narrow phones.
 In-app self-update (checks `store-version.json` on launch / "Check for
 updates", downloads its own APK from R2, verifies SHA-256, installs
 from inside the app; all updates optional). Verified:
-17,257,791 B, apksigner PASS (same cert), MainActivity and SelfUpdate
-in classes.dex, zipalign OK, SHA-256 `0e5ad31176f8c909f7e1104bde7765cd9d56794dcd4d4341e5bdc60ebf36996b`.
+17,287,095 B, apksigner PASS (same cert), MainActivity and DownloadCounts
+in classes.dex, zipalign OK, SHA-256 `09010e634e4b23de670fd85401b9523347c5d9efcee4d0174063c51b35ce7bfb`.
 Repo: `TalhaGoharWeb/talha-gohar-apps` (public, source + `catalog.json`).
 **Phone acceptance still pending** — install it on a real phone and
 confirm the tagline change (design docs are untracked; they live in

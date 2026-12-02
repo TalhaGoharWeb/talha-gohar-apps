@@ -113,9 +113,10 @@
             </LinearLayout>
 
             <!-- The chips row scrolls horizontally when it overflows
-                 (v1.4.7: a fourth downloads chip joins the row, and
-                 the Urdu wording is wide — on a 360dp phone the four
-                 chips no longer fit side by side). -->
+                 (v1.4.8: the downloads chip moved out onto its own
+                 line below — as the 4th chip it sat off-screen to
+                 the right on a 360dp phone with no hint the row
+                 scrolls, so nobody ever saw it). -->
             <HorizontalScrollView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -169,25 +170,29 @@
                     android:textSize="12sp"
                     android:textStyle="bold" />
 
-                <!-- Download counter (v1.4.7): hidden until a count
-                     was actually fetched — never a misleading 0. -->
-                <TextView
-                    android:id="@+id/chipDownloads"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginStart="8dp"
-                    android:background="@drawable/chip_translucent"
-                    android:paddingStart="12dp"
-                    android:paddingTop="6dp"
-                    android:paddingEnd="12dp"
-                    android:paddingBottom="6dp"
-                    android:textColor="@android:color/white"
-                    android:textSize="12sp"
-                    android:textStyle="bold"
-                    android:visibility="gone" />
-
             </LinearLayout>
             </HorizontalScrollView>
+
+            <!-- Download counter (v1.4.8): its own line directly
+                 below the chips row, so it is always visible on
+                 every phone in both locales without scrolling.
+                 Hidden until any counts were fetched — a missing
+                 key in a fetched cache means 0, never unknown. -->
+            <TextView
+                android:id="@+id/chipDownloads"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="start"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/chip_translucent"
+                android:paddingStart="12dp"
+                android:paddingTop="6dp"
+                android:paddingEnd="12dp"
+                android:paddingBottom="6dp"
+                android:textColor="@android:color/white"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:visibility="gone" />
 
             <!-- The primary action lives in the sticky bottom bar now;
                  it stays visible while the page scrolls. -->

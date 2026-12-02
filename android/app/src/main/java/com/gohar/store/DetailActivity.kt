@@ -230,12 +230,14 @@ class DetailActivity : AppCompatActivity() {
             .also { styleDialogButtons(it, destructive = true) }
     }
 
-    /** Download-count chip (v1.4.7): shown only when a count was
-     * actually fetched for this app — hidden on fetch failure, never
-     * a misleading 0 when offline. A genuine fetched 0 shows as
-     * "0 downloads". Numbers stay Latin (Phase 2 D16). The fetch is
-     * attempted once per detail page; the 1.5 s poll only re-reads
-     * the cache, never the network. */
+    /** Download-count chip (v1.4.7, fixed v1.4.8): shown once any
+     * counts were fetched — a missing key in a fetched cache means
+     * 0 (the endpoint only lists apps with at least one completed
+     * download). Hidden only while the cache is absent (never
+     * fetched / fetch failed), never a misleading 0 when offline.
+     * Numbers stay Latin (Phase 2 D16). The fetch is attempted
+     * once per detail page; the 1.5 s poll only re-reads the
+     * cache, never the network. */
     private fun updateDownloadsChip() {
         val app = app ?: return
         val count = DownloadCounts.getCount(app.id)
