@@ -345,10 +345,47 @@
       "whatsNewUr": [
         "ایپ بار کا عنوان اب ہمیشہ نظر آتا ہے، اور مصادر اب سرور سے روزانہ تازہ ہوتے ہیں — انٹرنیٹ ہو تو نیا مواد خود آ جاتا ہے، ورنہ پرانا مواد ویسے ہی چلتا ہے۔"
       ]
+    },
+    {
+      "apkUrl": "https:\/\/pub-0a3c45ecfda3453fa481bec1ae1d6495.r2.dev\/lafz-khoj-v1.0.1.apk",
+      "category": "Education",
+      "description": "Lafz Khoj is a colourful Urdu word-search game for children. Swipe Urdu letters in a grid to find hidden words, then learn each word's simple Urdu meaning and earn stars and coins. 240 levels across 11 themes — including Islam, with the five pillars and Islamic words — all offline, no account, no ads.",
+      "developer": "Muhammad Talha Bin Fareed",
+      "featured": false,
+      "iconColor": "#7C4DFF",
+      "iconLetter": "ل",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/TalhaGoharWeb\/talha-gohar-apps\/main\/icons\/lafz-khoj.png",
+      "id": "lafz-khoj",
+      "minSdk": 24,
+      "name": "Lafz Khoj",
+      "nameUr": "لفظ کھوج",
+      "packageName": "com.talhagohar.lafzkhoj",
+      "screenshots": [],
+      "sizeBytes": 51895833,
+      "tagline": "Find Urdu words, win rewards — 240 levels for children.",
+      "versionCode": 2,
+      "versionName": "1.0.1",
+      "whatsNew": [
+        "240 levels, 11 themes including Islam, meanings in simple Urdu",
+        "Fixed: a word spelled correctly anywhere in the grid now counts",
+        "Bigger app icon, splash screen with developer name",
+        "Word meanings now in Nastaleeq font, and the game checks for updates itself"
+      ],
+      "iconColor2": "#FF5D8F",
+      "taglineUr": "اردو لفظ ڈھونڈو، انعام پاؤ — بچوں کے لیے 240 سطحیں۔",
+      "descriptionUr": "لفظ کھوج بچوں کے لیے رنگا رنگ اردو لفظ تلاش کھیل ہے۔ گرڈ میں اردو حروف پر انگلی پھیر کر چھپے ہوئے لفظ ڈھونڈیں، پھر ہر لفظ کا سادہ اردو معنی سیکھیں اور ستارے اور سکے جیتیں۔ اسلام سمیت 11 موضوعات میں 240 سطحیں — پانچ ارکان اور اسلامی الفاظ کے ساتھ — سب کچھ آف لائن، بغیر اکاؤنٹ اور بغیر اشتہار کے۔",
+      "categoryUr": "تعلیم",
+      "whatsNewUr": [
+        "240 سطحیں، اسلام سمیت 11 موضوعات، سادہ اردو میں معنی",
+        "درستگی: لفظ گرڈ میں جہاں بھی صحیح لکھا ہو، اب صحیح مانا جائے گا",
+        "بڑا ایپ آئیکون، ڈویلپر کے نام کے ساتھ سپلیش سکرین",
+        "لفظوں کے معنی اب نستعلیق فونٹ میں، اور گیم خود اپ ڈیٹ چیک کرے گی"
+      ],
+      "comingSoonUr": null
     }
   ],
   "catalogVersion": 1,
   "storeName": "Talha Gohar Apps",
   "tagline": "Free apps by Muhammad Talha Bin Fareed.",
-  "updated": "2026-11-30"
+  "updated": "2026-12-02"
 }

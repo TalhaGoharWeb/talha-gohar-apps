@@ -306,10 +306,86 @@
                 "\u0627\u0628 \u0627\u0633\u0679\u0648\u0631 \u0645\u06cc\u06ba \u0634\u0627\u0645\u0644 \u2014 \u0631\u0633\u0627\u0626\u06cc \u0635\u0631\u0641 \u062f\u0639\u0648\u062a \u067e\u0631\u06d4"
           ],
           "comingSoonUr": null
+    },
+    {
+      "apkUrl": "https:\/\/pub-17ed341908884a34a96da28d59eaddf8.r2.dev/mizan-as-sarf-v1.0.7-release.apk",
+      "category": "Education",
+      "categoryUr": "تعلیم",
+      "comingSoonUr": null,
+      "description": "Meezan as-Sarf is a complete Arabic morphology companion, offline on your phone. Type any root and get its full conjugation — 43 tables covering past, present, imperative, prohibition and derived nouns. Sarf saghir and kabir, as tables or cards, with or without diacritics, with an Urdu translation for every form. Plus a 2,925-entry masadir lexicon, 42 verb patterns, grammar rules with explanations, and PDF / image export. No internet, no account needed.",
+      "descriptionUr": "میزان الصرف عربی صرف کا مکمل ساتھی ہے، اب آپ کے فون پر، بغیر انٹرنیٹ کے۔ کسی بھی فعل کا مادہ لکھیں، میزان الصرف اس کی پوری گردان بنا دیتا ہے — ماضی، مضارع، امر، نہی اور اسمائے مشتقہ کی 43 گردانیں۔ صرفِ صغیر اور صرفِ کبیر، جدول یا کارڈ کی صورت میں، اعراب کے ساتھ یا بغیر، اور ہر صورت کا اردو ترجمہ ساتھ۔ ساتھ میں 2,925 مصادر کی فہرست، 42 ابواب، صرفی قواعد اور تعلیل — اور ہر گردان PDF یا تصویر کی صورت میں برآمد کر کے شیئر کی جا سکتی ہے۔ عربی کے طالب علم، مدرس اور محقق کے لیے — سب کچھ آف لائن، بغیر کسی اکاؤنٹ کے۔",
+      "developer": "Muhammad Talha Bin Fareed",
+      "featured": false,
+      "iconColor": "#0F5B55",
+      "iconColor2": "#C5A15B",
+      "iconLetter": "M",
+      "iconUrl": "https:\/\/raw.githubusercontent.com/TalhaGoharWeb/talha-gohar-apps/main/icons/mizan-as-sarf.png",
+      "id": "mizan-as-sarf",
+      "minSdk": 24,
+      "name": "Meezan as-Sarf",
+      "nameUr": "میزان الصرف",
+      "packageName": "com.talhagohar.sarf_tool_app",
+      "screenshots": [
+        "https:\/\/raw.githubusercontent.com/TalhaGoharWeb/talha-gohar-apps/main/screenshots/mizan-as-sarf/01-splash.jpg",
+        "https:\/\/raw.githubusercontent.com/TalhaGoharWeb/talha-gohar-apps/main/screenshots/mizan-as-sarf/02-verb-page.jpg",
+        "https:\/\/raw.githubusercontent.com/TalhaGoharWeb/talha-gohar-apps/main/screenshots/mizan-as-sarf/03-tables.jpg",
+        "https:\/\/raw.githubusercontent.com/TalhaGoharWeb/talha-gohar-apps/main/screenshots/mizan-as-sarf/04-sigha.jpg",
+        "https:\/\/raw.githubusercontent.com/TalhaGoharWeb/talha-gohar-apps/main/screenshots/mizan-as-sarf/05-masadir.jpg",
+        "https:\/\/raw.githubusercontent.com/TalhaGoharWeb/talha-gohar-apps/main/screenshots/mizan-as-sarf/06-qawaid.jpg",
+        "https:\/\/raw.githubusercontent.com/TalhaGoharWeb/talha-gohar-apps/main/screenshots/mizan-as-sarf/07-settings.jpg"
+      ],
+      "sizeBytes": 68112300,
+      "tagline": "Arabic morphology, fully conjugated — offline.",
+      "taglineUr": "عربی صرف، مکمل گردان — آف لائن۔",
+      "versionCode": 8,
+      "versionName": "1.0.7",
+      "whatsNew": [
+        "AppBar title always visible, and masadir now sync daily from the server — new content arrives automatically when online, old content keeps working offline."
+      ],
+      "whatsNewUr": [
+        "ایپ بار کا عنوان اب ہمیشہ نظر آتا ہے، اور مصادر اب سرور سے روزانہ تازہ ہوتے ہیں — انٹرنیٹ ہو تو نیا مواد خود آ جاتا ہے، ورنہ پرانا مواد ویسے ہی چلتا ہے۔"
+      ]
+    },
+    {
+      "apkUrl": "https:\/\/pub-0a3c45ecfda3453fa481bec1ae1d6495.r2.dev\/lafz-khoj-v1.0.1.apk",
+      "category": "Education",
+      "description": "Lafz Khoj is a colourful Urdu word-search game for children. Swipe Urdu letters in a grid to find hidden words, then learn each word's simple Urdu meaning and earn stars and coins. 240 levels across 11 themes — including Islam, with the five pillars and Islamic words — all offline, no account, no ads.",
+      "developer": "Muhammad Talha Bin Fareed",
+      "featured": false,
+      "iconColor": "#7C4DFF",
+      "iconLetter": "ل",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/TalhaGoharWeb\/talha-gohar-apps\/main\/icons\/lafz-khoj.png",
+      "id": "lafz-khoj",
+      "minSdk": 24,
+      "name": "Lafz Khoj",
+      "nameUr": "لفظ کھوج",
+      "packageName": "com.talhagohar.lafzkhoj",
+      "screenshots": [],
+      "sizeBytes": 51895833,
+      "tagline": "Find Urdu words, win rewards — 240 levels for children.",
+      "versionCode": 2,
+      "versionName": "1.0.1",
+      "whatsNew": [
+        "240 levels, 11 themes including Islam, meanings in simple Urdu",
+        "Fixed: a word spelled correctly anywhere in the grid now counts",
+        "Bigger app icon, splash screen with developer name",
+        "Word meanings now in Nastaleeq font, and the game checks for updates itself"
+      ],
+      "iconColor2": "#FF5D8F",
+      "taglineUr": "اردو لفظ ڈھونڈو، انعام پاؤ — بچوں کے لیے 240 سطحیں۔",
+      "descriptionUr": "لفظ کھوج بچوں کے لیے رنگا رنگ اردو لفظ تلاش کھیل ہے۔ گرڈ میں اردو حروف پر انگلی پھیر کر چھپے ہوئے لفظ ڈھونڈیں، پھر ہر لفظ کا سادہ اردو معنی سیکھیں اور ستارے اور سکے جیتیں۔ اسلام سمیت 11 موضوعات میں 240 سطحیں — پانچ ارکان اور اسلامی الفاظ کے ساتھ — سب کچھ آف لائن، بغیر اکاؤنٹ اور بغیر اشتہار کے۔",
+      "categoryUr": "تعلیم",
+      "whatsNewUr": [
+        "240 سطحیں، اسلام سمیت 11 موضوعات، سادہ اردو میں معنی",
+        "درستگی: لفظ گرڈ میں جہاں بھی صحیح لکھا ہو، اب صحیح مانا جائے گا",
+        "بڑا ایپ آئیکون، ڈویلپر کے نام کے ساتھ سپلیش سکرین",
+        "لفظوں کے معنی اب نستعلیق فونٹ میں، اور گیم خود اپ ڈیٹ چیک کرے گی"
+      ],
+      "comingSoonUr": null
     }
   ],
   "catalogVersion": 1,
   "storeName": "Talha Gohar Apps",
   "tagline": "Free apps by Muhammad Talha Bin Fareed.",
-  "updated": "2026-11-28"
+  "updated": "2026-12-02"
 }
