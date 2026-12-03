@@ -276,36 +276,39 @@
       "comingSoonUr": null
     },
     {
-      "apkUrl": "https://drive.google.com/uc?id=1GSHbmM37H6Iqax3bLZiOHiZB0qvzTCqN&export=download",
+      "apkUrl": "https://drive.google.com/uc?id=100sKrkYDLRX4cBlB5bmpXvOdP8dfHG29&export=download",
       "category": "Books & Reference",
       "description": "Matn al-Ashmawiyya is a short classical primer by Imam 'Abd al-Bari al-Ashmawi al-Rifa'i. This app brings the whole book to your phone: the Arabic matn from the printed edition (edited by Dr Nayif b. 'Abd al-Rahman Al al-Shaykh Mubarak, al-Ahsa 1433H), passage by passage, with Urdu and English translations beneath each passage, and 190 short Sharh notes to open up the meaning. Read in three modes \u2014 matn only, matn with translation, or translation only \u2014 search the full text, and bookmark passages. Free, fully offline, no account, no ads.",
       "developer": "Muhammad Talha Bin Fareed",
       "featured": false,
       "iconColor": "#0B6B4A",
       "iconLetter": "M",
+      "iconUrl": "https:\/\/raw.githubusercontent.com/TalhaGoharWeb/talha-gohar-apps/main/icons/matn-al-ashmawiyya.png",
       "id": "matn-al-ashmawiyya",
       "minSdk": 24,
       "name": "Matn Al Ashmawiyya",
       "nameUr": "متن العشماویہ",
       "packageName": "com.talhagohar.matnashmawiyya",
       "screenshots": [],
-      "sizeBytes": 54977676,
+      "sizeBytes": 55155002,
       "tagline": "The classical primer \u2014 Arabic matn with Urdu and English, passage by passage.",
-      "versionCode": 1,
-      "versionName": "0.1.0",
+      "versionCode": 2,
+      "versionName": "0.1.1",
       "whatsNew": [
-        "First release \u2014 the complete book: 15 chapters, 71 passages",
-        "Urdu and English translations beneath every passage, with 190 Sharh notes",
-        "Three reading modes, full-text search and bookmarks"
+        "Damima (Appendices) \u2014 three appendices in Urdu and English: What is Fiqh, Maliki categorisations, and Maliki terminology",
+        "Sharh notes now link straight to the matching appendix with a \u2018See Appendix\u2019 button",
+        "New launcher icon for Matn Al Ashmawiyya",
+        "Appendix titles and text now appear in search"
       ],
       "iconColor2": "#C9A227",
       "taglineUr": "کلاسیکی مختصر کتاب \u2014 عربی متن، عبارت بہ عبارت اردو اور انگریزی ترجمے کے ساتھ۔",
       "descriptionUr": "متن العشماویہ امام عبد الباری العشماوی الرفاعی کی ایک مختصر کلاسیکی کتاب ہے۔ یہ ایپ پوری کتاب آپ کے فون پر لے آئی ہے: مطبوعہ نسخے سے عربی متن (تحقیق ڈاکٹر نایف بن عبد الرحمن آل الشیخ مبارک، الاحساء 1433ھ)، عبارت بہ عبارت، ہر عبارت کے نیچے اردو اور انگریزی ترجمہ، اور معنی کھولنے والے 190 مختصر شرحی نوٹس۔ تین انداز میں پڑھیں \u2014 صرف متن، متن ترجمے کے ساتھ، یا صرف ترجمہ \u2014 مکمل متن میں تلاش کریں اور پسندیدہ مقامات محفوظ کریں۔ مفت، مکمل آف لائن، نہ اکاؤنٹ کی ضرورت، نہ اشتہار۔",
       "categoryUr": "کتب و حوالہ",
       "whatsNewUr": [
-        "پہلی ریلیز \u2014 مکمل کتاب: 15 ابواب، 71 عبارات",
-        "ہر عبارت کے نیچے اردو اور انگریزی ترجمہ، 190 شرحی نوٹس کے ساتھ",
-        "تین مطالعاتی انداز، مکمل متن میں تلاش اور پسندیدہ مقامات"
+        "ضمیمہ — تین ضمیمے اردو اور انگریزی میں: فقہ کیا ہے، مالکی تقسیم بندی، اور مالکی اصطلاحات",
+        "شرحی نوٹس اب «ضمیمہ دیکھیں» کے بٹن سے متعلقہ ضمیمے پر لے جاتے ہیں",
+        "متن العشماویہ کا نیا آئکن",
+        "تلاش میں اب ضمیموں کے عنوانات اور متن بھی ملتے ہیں"
       ],
       "comingSoonUr": null
     },
