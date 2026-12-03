@@ -276,7 +276,7 @@
       "comingSoonUr": null
     },
     {
-      "apkUrl": "https://drive.google.com/uc?id=100sKrkYDLRX4cBlB5bmpXvOdP8dfHG29&export=download",
+      "apkUrl": "https://drive.google.com/uc?id=1aLwHviBMSt7tO-uuSvGwVgy1IvL-O7vh&export=download",
       "category": "Books & Reference",
       "description": "Matn al-Ashmawiyya is a short classical primer by Imam 'Abd al-Bari al-Ashmawi al-Rifa'i. This app brings the whole book to your phone: the Arabic matn from the printed edition (edited by Dr Nayif b. 'Abd al-Rahman Al al-Shaykh Mubarak, al-Ahsa 1433H), passage by passage, with Urdu and English translations beneath each passage, and 190 short Sharh notes to open up the meaning. Read in three modes \u2014 matn only, matn with translation, or translation only \u2014 search the full text, and bookmark passages. Free, fully offline, no account, no ads.",
       "developer": "Muhammad Talha Bin Fareed",
@@ -290,10 +290,10 @@
       "nameUr": "متن العشماویہ",
       "packageName": "com.talhagohar.matnashmawiyya",
       "screenshots": [],
-      "sizeBytes": 55155002,
+      "sizeBytes": 55155006,
       "tagline": "The classical primer \u2014 Arabic matn with Urdu and English, passage by passage.",
-      "versionCode": 2,
-      "versionName": "0.1.1",
+      "versionCode": 3,
+      "versionName": "0.1.2",
       "whatsNew": [
         "Damima (Appendices) \u2014 three appendices in Urdu and English: What is Fiqh, Maliki categorisations, and Maliki terminology",
         "Sharh notes now link straight to the matching appendix with a \u2018See Appendix\u2019 button",
