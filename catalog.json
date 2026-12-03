@@ -309,6 +309,44 @@
       "comingSoonUr": null
     },
     {
+      "apkUrl": "https:\/\/drive.google.com\/uc?id=1MLqOgaUcYbQWfU6DIw5KpY1zkQ_eqXb0&export=download",
+      "category": "Books & Reference",
+      "comingSoon": null,
+      "description": "Murshid al-Mu'in is the famous versified primer by Imam 'Abd al-Wahid ibn 'Ashir (d. 1040H): 317 verses of rajaz gathering what a believer needs — Ash'ari creed, Maliki fiqh of worship, and Junaydi tasawwuf. This app brings the whole poem to your phone, verse by verse: the Arabic couplet, with Urdu and fresh English translations beneath each verse, and 554 short Sharh notes from Sidi Mayyara's al-Durr al-Thamin to open up the meaning. Read in three modes — matn only, matn with translation, or translation only — search the full text, bookmark verses, copy any verse, and save your own notes on any verse. Free, fully offline, no account, no ads.",
+      "developer": "Muhammad Talha Bin Fareed",
+      "featured": false,
+      "iconColor": "#013135",
+      "iconLetter": "M",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/TalhaGoharWeb\/talha-gohar-apps\/main\/icons\/murshid-al-muin.png",
+      "id": "murshid-al-muin",
+      "minSdk": 24,
+      "name": "Murshid al-Mu'in",
+      "nameUr": "مرشد المعین",
+      "packageName": "com.talhagohar.murshidmuin",
+      "screenshots": [],
+      "sizeBytes": 54088777,
+      "tagline": "The guiding helper — 317 verses of creed, fiqh and tasawwuf, verse by verse.",
+      "versionCode": 1,
+      "versionName": "0.1.0",
+      "whatsNew": [
+        "First release — the whole poem: 317 verses in 10 sections, from creed to tasawwuf",
+        "Urdu translation with a fresh English translation beneath every verse",
+        "554 Sharh notes from Sidi Mayyara's al-Durr al-Thamin, opening under each verse",
+        "Verse-by-verse reading — bookmarks, copy, and your own notes on any verse"
+      ],
+      "iconColor2": "#C9A227",
+      "taglineUr": "رہنما مددگار — عقیدہ، فقہ اور تصوف کے 317 اشعار، شعر بہ شعر۔",
+      "descriptionUr": "مرشد المعین امام عبد الواحد بن عاشر رحمہ اللہ (متوفی 1040ھ) کی مشہور منظوم کتاب ہے: رجز کے 317 اشعار جن میں مومن کی ضرورت کا علم جمع ہے — اشعری عقیدہ، مالکی فقہِ عبادات اور جنیدی تصوف۔ یہ ایپ پوری نظم آپ کے فون پر لے آئی ہے، شعر بہ شعر: عربی شعر، اس کے نیچے اردو اور نیا انگریزی ترجمہ، اور معنی کھولنے والے سیدی میارہ کی الدر الثمین سے 554 مختصر شرحی نوٹس۔ تین انداز میں پڑھیں — صرف متن، متن ترجمے کے ساتھ، یا صرف ترجمہ — مکمل متن میں تلاش کریں، اشعار بک مارک کریں، کسی بھی شعر کو کاپی کریں اور کسی بھی شعر پر اپنا نوٹ لکھیں۔ مفت، مکمل آف لائن، نہ اکاؤنٹ کی ضرورت، نہ اشتہار۔",
+      "categoryUr": "کتب و حوالہ",
+      "whatsNewUr": [
+        "پہلی اشاعت — پوری نظم: 10 حصوں میں 317 اشعار، عقیدے سے تصوف تک",
+        "ہر شعر کے نیچے اردو ترجمہ اور نیا انگریزی ترجمہ",
+        "سیدی میارہ کی الدر الثمین سے 554 شرحی نوٹس، ہر شعر کے نیچے",
+        "شعر بہ شعر مطالعہ — بک مارک، کاپی، اور کسی بھی شعر پر اپنا نوٹ"
+      ],
+      "comingSoonUr": null
+    },
+    {
           "apkUrl": "https://drive.google.com/uc?id=1PbF6l_yNbIIxDat7EMmFyot2e9tXiWpp&export=download",
           "category": "Books & Reference",
           "description": "Maliki Fiqh Book Admin is the editors' tool for the Maliki fiqh books: review lines, translations and Sharh notes, approve content, and manage books and people. Access is by invitation only \u2014 apply from this page and every request is reviewed by the owner.",
