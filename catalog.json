@@ -276,6 +276,40 @@
       "comingSoonUr": null
     },
     {
+      "apkUrl": "https://drive.google.com/uc?id=1GSHbmM37H6Iqax3bLZiOHiZB0qvzTCqN&export=download",
+      "category": "Books & Reference",
+      "description": "Matn al-Ashmawiyya is a short classical primer by Imam 'Abd al-Bari al-Ashmawi al-Rifa'i. This app brings the whole book to your phone: the Arabic matn from the printed edition (edited by Dr Nayif b. 'Abd al-Rahman Al al-Shaykh Mubarak, al-Ahsa 1433H), passage by passage, with Urdu and English translations beneath each passage, and 190 short Sharh notes to open up the meaning. Read in three modes \u2014 matn only, matn with translation, or translation only \u2014 search the full text, and bookmark passages. Free, fully offline, no account, no ads.",
+      "developer": "Muhammad Talha Bin Fareed",
+      "featured": false,
+      "iconColor": "#0B6B4A",
+      "iconLetter": "M",
+      "id": "matn-al-ashmawiyya",
+      "minSdk": 24,
+      "name": "Matn Al Ashmawiyya",
+      "nameUr": "متن العشماویہ",
+      "packageName": "com.talhagohar.matnashmawiyya",
+      "screenshots": [],
+      "sizeBytes": 54977676,
+      "tagline": "The classical primer \u2014 Arabic matn with Urdu and English, passage by passage.",
+      "versionCode": 1,
+      "versionName": "0.1.0",
+      "whatsNew": [
+        "First release \u2014 the complete book: 15 chapters, 71 passages",
+        "Urdu and English translations beneath every passage, with 190 Sharh notes",
+        "Three reading modes, full-text search and bookmarks"
+      ],
+      "iconColor2": "#C9A227",
+      "taglineUr": "کلاسیکی مختصر کتاب \u2014 عربی متن، عبارت بہ عبارت اردو اور انگریزی ترجمے کے ساتھ۔",
+      "descriptionUr": "متن العشماویہ امام عبد الباری العشماوی الرفاعی کی ایک مختصر کلاسیکی کتاب ہے۔ یہ ایپ پوری کتاب آپ کے فون پر لے آئی ہے: مطبوعہ نسخے سے عربی متن (تحقیق ڈاکٹر نایف بن عبد الرحمن آل الشیخ مبارک، الاحساء 1433ھ)، عبارت بہ عبارت، ہر عبارت کے نیچے اردو اور انگریزی ترجمہ، اور معنی کھولنے والے 190 مختصر شرحی نوٹس۔ تین انداز میں پڑھیں \u2014 صرف متن، متن ترجمے کے ساتھ، یا صرف ترجمہ \u2014 مکمل متن میں تلاش کریں اور پسندیدہ مقامات محفوظ کریں۔ مفت، مکمل آف لائن، نہ اکاؤنٹ کی ضرورت، نہ اشتہار۔",
+      "categoryUr": "کتب و حوالہ",
+      "whatsNewUr": [
+        "پہلی ریلیز \u2014 مکمل کتاب: 15 ابواب، 71 عبارات",
+        "ہر عبارت کے نیچے اردو اور انگریزی ترجمہ، 190 شرحی نوٹس کے ساتھ",
+        "تین مطالعاتی انداز، مکمل متن میں تلاش اور پسندیدہ مقامات"
+      ],
+      "comingSoonUr": null
+    },
+    {
           "apkUrl": "https://drive.google.com/uc?id=1PbF6l_yNbIIxDat7EMmFyot2e9tXiWpp&export=download",
           "category": "Books & Reference",
           "description": "Maliki Fiqh Book Admin is the editors' tool for the Maliki fiqh books: review lines, translations and Sharh notes, approve content, and manage books and people. Access is by invitation only \u2014 apply from this page and every request is reviewed by the owner.",
