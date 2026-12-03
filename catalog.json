@@ -276,7 +276,7 @@
       "comingSoonUr": null
     },
     {
-          "apkUrl": null,
+          "apkUrl": "https://drive.google.com/uc?id=1PbF6l_yNbIIxDat7EMmFyot2e9tXiWpp&export=download",
           "category": "Books & Reference",
           "description": "Maliki Fiqh Book Admin is the editors' tool for the Maliki fiqh books: review lines, translations and Sharh notes, approve content, and manage books and people. Access is by invitation only \u2014 apply from this page and every request is reviewed by the owner.",
           "developer": "Muhammad Talha Bin Fareed",
@@ -291,19 +291,21 @@
           "nameUr": "\u0645\u0627\u0644\u06a9\u06cc \u0641\u0642\u06c1 \u0628\u06a9 \u0627\u06cc\u0688\u0645\u0646",
           "packageName": "com.talhagohar.malikibooks.admin",
           "screenshots": [],
-          "sizeBytes": 79798322,
+          "sizeBytes": 80093618,
           "tagline": "Editors' tool for the Maliki fiqh books \u2014 by invitation only.",
-          "versionCode": 14,
-          "versionName": "0.6.4",
+          "versionCode": 17,
+          "versionName": "0.6.7",
           "whatsNew": [
-                "Now listed in the store \u2014 access by invitation only."
+                "Per-book database schemas \u2014 each book now has its own separate schema",
+                "Ashmawiyya book support in the admin"
           ],
           "iconColor2": "#C9A227",
           "taglineUr": "\u0645\u0627\u0644\u06a9\u06cc \u0641\u0642\u06c1 \u06a9\u06cc \u06a9\u062a\u0627\u0628\u0648\u06ba \u06a9\u0627 \u0627\u06cc\u0688\u0645\u0646 \u0679\u0648\u0644 \u2014 \u0635\u0631\u0641 \u062f\u0639\u0648\u062a \u067e\u0631\u06d4",
           "descriptionUr": "\u0645\u0627\u0644\u06a9\u06cc \u0641\u0642\u06c1 \u0628\u06a9 \u0627\u06cc\u0688\u0645\u0646 \u0645\u0627\u0644\u06a9\u06cc \u0641\u0642\u06c1 \u06a9\u06cc \u06a9\u062a\u0627\u0628\u0648\u06ba \u06a9\u0627 \u0627\u06cc\u0688\u0645\u0646 \u0679\u0648\u0644 \u06c1\u06d2: \u0633\u0637\u0631\u06cc\u06ba\u060c \u062a\u0631\u0627\u062c\u0645 \u0627\u0648\u0631 \u0634\u0631\u062d\u06cc \u0646\u0648\u0679\u0633 \u062f\u06cc\u06a9\u06be\u06cc\u06ba\u060c \u0645\u0648\u0627\u062f \u0645\u0646\u0638\u0648\u0631 \u06a9\u0631\u06cc\u06ba\u060c \u0627\u0648\u0631 \u06a9\u062a\u0627\u0628\u06cc\u06ba \u0627\u0648\u0631 \u0627\u0641\u0631\u0627\u062f \u0633\u0646\u0628\u06be\u0627\u0644\u06cc\u06ba\u06d4 \u0631\u0633\u0627\u0626\u06cc \u0635\u0631\u0641 \u062f\u0639\u0648\u062a \u067e\u0631 \u06c1\u06d2 \u2014 \u0627\u0633 \u0635\u0641\u062d\u06d2 \u0633\u06d2 \u062f\u0631\u062e\u0648\u0627\u0633\u062a \u0628\u06be\u06cc\u062c\u06cc\u06ba\u060c \u06c1\u0631 \u062f\u0631\u062e\u0648\u0627\u0633\u062a \u0645\u0627\u0644\u06a9 \u062e\u0648\u062f \u062f\u06cc\u06a9\u06be\u06d2 \u06af\u0627\u06d4",
           "categoryUr": "\u06a9\u062a\u0627\u0628 \u0648 \u062d\u0648\u0627\u0644\u06c1",
           "whatsNewUr": [
-                "\u0627\u0628 \u0627\u0633\u0679\u0648\u0631 \u0645\u06cc\u06ba \u0634\u0627\u0645\u0644 \u2014 \u0631\u0633\u0627\u0626\u06cc \u0635\u0631\u0641 \u062f\u0639\u0648\u062a \u067e\u0631\u06d4"
+                "ہر کتاب کا اپنا الگ ڈیٹابیس اسکیما",
+                "عشماویہ کتاب کی ایڈمن میں مدد"
           ],
           "comingSoonUr": null
     },
@@ -387,5 +389,5 @@
   "catalogVersion": 1,
   "storeName": "Talha Gohar Apps",
   "tagline": "Free apps by Muhammad Talha Bin Fareed.",
-  "updated": "2026-12-02"
+  "updated": "2026-12-03"
 }
