@@ -160,7 +160,7 @@
       "comingSoonUr": null
     },
     {
-      "apkUrl": "https:\/\/github.com\/TalhaGoharWeb\/maliki-prayer-times-app\/releases\/download\/v1.3.9+15\/maliki-prayer-times-v1.3.9+15.apk",
+      "apkUrl": "https:\/\/github.com\/TalhaGoharWeb\/maliki-prayer-times-app\/releases\/download\/v1.3.10+16\/maliki-prayer-times-v1.3.10+16.apk",
       "category": "Lifestyle",
       "description": "Maliki Prayer Times gives prayer times by Maliki fiqh, with separate ikhtiyari and daruri times for every prayer. It offers azan notifications, a qaza tracker, travel guidance for qasr and jama, a qibla compass and a monthly timetable — in Urdu, English, Arabic and French. Free, fully offline, no account needed.",
       "developer": "Muhammad Talha Bin Fareed",
@@ -176,23 +176,19 @@
       "screenshots": [],
       "sizeBytes": 72114101,
       "tagline": "Prayer times by Maliki fiqh — free and offline.",
-      "versionCode": 15,
-      "versionName": "1.3.9",
+      "versionCode": 16,
+      "versionName": "1.3.10",
       "whatsNew": [
-        "Qaza screens now load instantly — no more hanging",
-        "Azan notifications",
-        "Qaza tracker",
-        "Qibla compass and monthly timetable"
+        "Beep alerts now use alarm audio, so they are heard in silent mode and Do Not Disturb",
+        "Test notification text now matches the selected sound instead of always saying adhan"
       ],
       "iconColor2": "#2E7682",
       "taglineUr": "مالکی فقہ کے مطابق نماز کے اوقات — مفت اور آف لائن۔",
       "descriptionUr": "مالکی نماز کے اوقات مالکی فقہ کے مطابق نماز کے اوقات بتاتی ہے، ہر نماز کے لیے اختیاری اور ضروری وقت الگ الگ۔ اس میں اذان کی اطلاع، قضا ٹریکر، سفر میں قصر و جمع کی رہنمائی، قبلہ نما اور ماہانہ جدول شامل ہیں — اردو، انگریزی، عربی اور فرانسیسی میں۔ مفت، مکمل آف لائن، کسی اکاؤنٹ کی ضرورت نہیں۔",
       "categoryUr": "طرزِ زندگی",
       "whatsNewUr": [
-        "قضا اسکرین اب فوراً کھلتی ہے — اٹکتی نہیں",
-        "اذان کی اطلاع",
-        "قضا ٹریکر",
-        "قبلہ نما اور ماہانہ جدول"
+        "بیپ کی آواز اب الارم کی آواز کے طور پر بجے گی، اس لیے خاموش موڈ اور ڈو ناٹ ڈسٹرب میں بھی سنائی دے گی",
+        "جانچ کی اطلاع کا متن اب منتخب آواز کے مطابق ہے — بیپ پر اذان نہیں لکھا جاتا"
       ],
       "comingSoonUr": null
     },
