@@ -276,9 +276,9 @@
       "comingSoonUr": null
     },
     {
-      "apkUrl": "https://drive.google.com/uc?id=1aLwHviBMSt7tO-uuSvGwVgy1IvL-O7vh&export=download",
+      "apkUrl": "https://drive.google.com/uc?id=155E3iyD6Yg0I3TxPgbYyplLRWcmRH7sL&export=download",
       "category": "Books & Reference",
-      "description": "Matn al-Ashmawiyya is a short classical primer by Imam 'Abd al-Bari al-Ashmawi al-Rifa'i. This app brings the whole book to your phone: the Arabic matn from the printed edition (edited by Dr Nayif b. 'Abd al-Rahman Al al-Shaykh Mubarak, al-Ahsa 1433H), passage by passage, with Urdu and English translations beneath each passage, and 190 short Sharh notes to open up the meaning. Read in three modes \u2014 matn only, matn with translation, or translation only \u2014 search the full text, and bookmark passages. Free, fully offline, no account, no ads.",
+      "description": "Matn al-Ashmawiyya is a short classical primer by Imam 'Abd al-Bari al-Ashmawi al-Rifa'i. This app brings the whole book to your phone: the Arabic matn from the printed edition (edited by Dr Nayif b. 'Abd al-Rahman Al al-Shaykh Mubarak, al-Ahsa 1433H), passage by passage, with Urdu and English translations beneath each passage, and 190 short Sharh notes to open up the meaning. Read in three modes \u2014 matn only, matn with translation, or translation only \u2014 search the full text, bookmark passages and single lines, copy any line, and save your own notes on any line. Free, fully offline, no account, no ads.",
       "developer": "Muhammad Talha Bin Fareed",
       "featured": false,
       "iconColor": "#0B6B4A",
@@ -290,25 +290,25 @@
       "nameUr": "متن العشماویہ",
       "packageName": "com.talhagohar.matnashmawiyya",
       "screenshots": [],
-      "sizeBytes": 55155006,
+      "sizeBytes": 55221254,
       "tagline": "The classical primer \u2014 Arabic matn with Urdu and English, passage by passage.",
-      "versionCode": 3,
-      "versionName": "0.1.2",
+      "versionCode": 4,
+      "versionName": "0.1.3",
       "whatsNew": [
-        "Damima (Appendices) \u2014 three appendices in Urdu and English: What is Fiqh, Maliki categorisations, and Maliki terminology",
-        "Sharh notes now link straight to the matching appendix with a \u2018See Appendix\u2019 button",
-        "New launcher icon for Matn Al Ashmawiyya",
-        "Appendix titles and text now appear in search"
+        "Notes on any line — long-press a line to save your own note, shown under the line while you read",
+        "Line bookmarks — long-press a line to bookmark it; bookmarked lines have their own section",
+        "Copy any line — Arabic matn with its translation, ready to share",
+        "Notes tab — all your notes in one place"
       ],
       "iconColor2": "#C9A227",
       "taglineUr": "کلاسیکی مختصر کتاب \u2014 عربی متن، عبارت بہ عبارت اردو اور انگریزی ترجمے کے ساتھ۔",
-      "descriptionUr": "متن العشماویہ امام عبد الباری العشماوی الرفاعی کی ایک مختصر کلاسیکی کتاب ہے۔ یہ ایپ پوری کتاب آپ کے فون پر لے آئی ہے: مطبوعہ نسخے سے عربی متن (تحقیق ڈاکٹر نایف بن عبد الرحمن آل الشیخ مبارک، الاحساء 1433ھ)، عبارت بہ عبارت، ہر عبارت کے نیچے اردو اور انگریزی ترجمہ، اور معنی کھولنے والے 190 مختصر شرحی نوٹس۔ تین انداز میں پڑھیں \u2014 صرف متن، متن ترجمے کے ساتھ، یا صرف ترجمہ \u2014 مکمل متن میں تلاش کریں اور پسندیدہ مقامات محفوظ کریں۔ مفت، مکمل آف لائن، نہ اکاؤنٹ کی ضرورت، نہ اشتہار۔",
+      "descriptionUr": "متن العشماویہ امام عبد الباری العشماوی الرفاعی کی ایک مختصر کلاسیکی کتاب ہے۔ یہ ایپ پوری کتاب آپ کے فون پر لے آئی ہے: مطبوعہ نسخے سے عربی متن (تحقیق ڈاکٹر نایف بن عبد الرحمن آل الشیخ مبارک، الاحساء 1433ھ)، عبارت بہ عبارت، ہر عبارت کے نیچے اردو اور انگریزی ترجمہ، اور معنی کھولنے والے 190 مختصر شرحی نوٹس۔ تین انداز میں پڑھیں \u2014 صرف متن، متن ترجمے کے ساتھ، یا صرف ترجمہ \u2014 مکمل متن میں تلاش کریں، پسندیدہ مقامات اور سطریں محفوظ کریں، کسی بھی سطر کو کاپی کریں اور کسی بھی سطر پر اپنا نوٹ لکھیں۔ مفت، مکمل آف لائن، نہ اکاؤنٹ کی ضرورت، نہ اشتہار۔",
       "categoryUr": "کتب و حوالہ",
       "whatsNewUr": [
-        "ضمیمہ — تین ضمیمے اردو اور انگریزی میں: فقہ کیا ہے، مالکی تقسیم بندی، اور مالکی اصطلاحات",
-        "شرحی نوٹس اب «ضمیمہ دیکھیں» کے بٹن سے متعلقہ ضمیمے پر لے جاتے ہیں",
-        "متن العشماویہ کا نیا آئکن",
-        "تلاش میں اب ضمیموں کے عنوانات اور متن بھی ملتے ہیں"
+        "کسی بھی سطر پر نوٹ — سطر دبا کر اپنا نوٹ لکھیں، پڑھتے وقت سطر کے نیچے دکھائی دے گا",
+        "سطروں کے بک مارک — سطر دبا کر بک مارک کریں؛ بک مارک شدہ سطروں کا اپنا حصہ ہے",
+        "کسی بھی سطر کو کاپی کریں — عربی متن ترجمے کے ساتھ، شیئر کرنے کے لیے تیار",
+        "نوٹس ٹیب — آپ کے تمام نوٹس ایک جگہ"
       ],
       "comingSoonUr": null
     },
