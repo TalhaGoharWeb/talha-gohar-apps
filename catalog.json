@@ -335,6 +335,41 @@
       "comingSoonUr": null
     },
     {
+      "apkUrl": "https:\/\/pub-09b2fad128814556b8c724128df2264e.r2.dev\/matn-al-muqaddimat-v0.1.3.apk",
+      "category": "Books & Reference",
+      "comingSoon": null,
+      "description": "Al-Muqaddimat is Imam Abu 'Abd Allah Muhammad ibn Yusuf al-Sanusi al-Tilimsani's (d. 895H) eight preliminaries — the companion to Umm al-Barahin, defining the concepts of Kalam by definition and division: judgments, voluntary actions, shirk, the roots of kufr and innovation, existents, opposites, the eternal attributes, and integrity. This app brings the whole book to your phone: the Arabic matn from the printed edition (tahqiq Dr Nizar Hammadi, Beirut 1430H/2009), passage by passage, with Urdu and fresh English translations beneath each passage, and 171 short Sharh notes from the classical commentaries to open up the meaning. Read in three modes — matn only, matn with translation, or translation only — search the full text, bookmark passages, copy any line, and save your own notes on any line. Free, fully offline, no account, no ads.",
+      "developer": "Muhammad Talha Bin Fareed",
+      "featured": false,
+      "iconColor": "#0B6B4A",
+      "iconLetter": "M",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/TalhaGoharWeb\/talha-gohar-apps\/main\/icons\/matn-al-muqaddimat.png",
+      "id": "matn-al-muqaddimat",
+      "minSdk": 24,
+      "name": "Al-Muqaddimat",
+      "nameUr": "المقدمات",
+      "packageName": "com.talhagohar.matnmuqaddimat",
+      "screenshots": [],
+      "sizeBytes": 55142136,
+      "tagline": "The eight preliminaries — Kalam concepts defined, passage by passage.",
+      "versionCode": 4,
+      "versionName": "0.1.3",
+      "minVersionCode": 4,
+      "whatsNew": [
+        "First store release — the whole book: 68 passages with Urdu and fresh English translations, and 171 Sharh notes from the classical commentaries",
+        "Force-update support — major updates now show a required-update dialog"
+      ],
+      "iconColor2": "#C9A227",
+      "taglineUr": "آٹھ مقدمے — علمِ کلام کی اصطلاحیں، عبارت بہ عبارت۔",
+      "descriptionUr": "المقدمات امام ابو عبد اللہ محمد بن یوسف السنوسی التلمسانی رحمہ اللہ (متوفی 895ھ) کے آٹھ مقدمے ہیں — ام البراہین کی ساتھی کتاب، جس میں علمِ کلام کی اصطلاحیں تعریف اور تقسیم سے بیان کی گئی ہیں: احکام، اختیاری افعال، شرک، کفر و بدعت کی اصول، موجودات، متقابل ممکنات، صفاتِ معانی ازلیہ اور امانت۔ یہ ایپ پوری کتاب آپ کے فون پر لے آئی ہے: مطبوعہ نسخے سے عربی متن (تحقیق ڈاکٹر نزار حمادی، بیروت 1430ھ)، عبارت بہ عبارت، ہر عبارت کے نیچے اردو اور نیا انگریزی ترجمہ، اور معنی کھولنے والے کلاسیکی شروح سے 171 مختصر شرحی نوٹس۔ تین انداز میں پڑھیں — صرف متن، متن ترجمے کے ساتھ، یا صرف ترجمہ — مکمل متن میں تلاش کریں، پسندیدہ مقامات محفوظ کریں، کسی بھی سطر کو کاپی کریں اور کسی بھی سطر پر اپنا نوٹ لکھیں۔ مفت، مکمل آف لائن، نہ اکاؤنٹ کی ضرورت، نہ اشتہار۔",
+      "categoryUr": "کتب و حوالہ",
+      "whatsNewUr": [
+        "پہلی اسٹور ریلیز — پوری کتاب: 68 عبارتیں اردو اور نئے انگریزی ترجمے کے ساتھ، اور کلاسیکی شروح سے 171 شرحی نوٹس",
+        "بڑی اپڈیٹس کے لیے فورس اپڈیٹ کی سہولت — اب ضروری اپڈیٹ کا ڈائیلاگ دکھائی دے گا"
+      ],
+      "comingSoonUr": null
+    },
+    {
           "apkUrl": "https:\/\/pub-09b2fad128814556b8c724128df2264e.r2.dev\/maliki-books-admin-v0.6.10.apk",
           "category": "Books & Reference",
           "description": "Maliki Fiqh Book Admin is the editors' tool for the Maliki fiqh books: review lines, translations and Sharh notes, approve content, and manage books and people. Access is by invitation only \u2014 apply from this page and every request is reviewed by the owner.",
