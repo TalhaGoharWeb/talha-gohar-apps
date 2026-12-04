@@ -28,6 +28,16 @@
         <package android:name="com.talhagohar.sarf_tool_app" />
         <package android:name="com.talhagohar.malikibooks.admin" />
         <package android:name="com.talhagohar.matnakhdari" />
+        <!-- v1.4.10 (2026-12-04): Ashmawiyya, Murshid al-Mu'in and Lafz
+             Khoj were missing from <queries> — same rule as v1.3.14 /
+             v1.4.6: every catalogue package must be listed, or
+             getPackageInfo() throws NameNotFoundException on Android 11+
+             and the store can never see the app as installed (no Open,
+             no Update — always Install, and the Updates tab never
+             lists it). -->
+        <package android:name="com.talhagohar.matnashmawiyya" />
+        <package android:name="com.talhagohar.murshidmuin" />
+        <package android:name="com.talhagohar.lafzkhoj" />
     </queries>
 
     <application

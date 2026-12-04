@@ -19,8 +19,8 @@ android {
         applicationId = "com.gohar.store"
         minSdk = 26
         targetSdk = 36
-        versionCode = 28
-        versionName = "1.4.9"
+        versionCode = 29
+        versionName = "1.4.10"
     }
 
     signingConfigs {
