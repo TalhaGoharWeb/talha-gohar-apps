@@ -6,14 +6,14 @@
 
 **One store for all of Talha's Android apps — browse, download and update, like a small Play Store.**
 
-[![Latest release](https://img.shields.io/badge/release-v1.4.8-0B2545)](https://github.com/TalhaGoharWeb/talha-gohar-apps)
+[![Latest release](https://img.shields.io/badge/release-v1.5.0-0B2545)](https://github.com/TalhaGoharWeb/talha-gohar-apps)
 [![Android](https://img.shields.io/badge/Android-8.0%2B_API_26-brightgreen)](https://developer.android.com/about/versions/oreo)
 [![Kotlin](https://img.shields.io/badge/Kotlin-AGP_9.1-7F52FF)](https://kotlinlang.org/)
 [![Material 3](https://img.shields.io/badge/Material_3-1.12.0-6750A4)](https://m3.material.io/)
 [![Target SDK](https://img.shields.io/badge/targetSdk-36-blue)](https://developer.android.com/about/versions/16)
 [![Urdu](https://img.shields.io/badge/Urdu-Jameel_Noori_Nastaleeq-gold)](#features)
 
-**Latest release:** v1.4.8 (code 27) · Package `com.gohar.store` · Android 8.0+ · ~17 MB · Urdu name: **طلحہ گوہر ایپس**
+**Latest release:** v1.5.0 (code 30) · Package `com.gohar.store` · Android 8.0+ · ~17 MB · Urdu name: **طلحہ گوہر ایپس**
 
 </div>
 
@@ -209,17 +209,17 @@ zipalign -c -v 4 app/build/outputs/apk/release/app-release.apk
 sha256sum app/build/outputs/apk/release/app-release.apk
 ```
 
-**v1.4.8 reference values**
+**v1.5.0 reference values**
 
 | Check | Value |
 |---|---|
-| Version | 1.4.8 (code 27), package `com.gohar.store` |
-| Size | 17,287,095 bytes |
-| SHA-256 | `09010e634e4b23de670fd85401b9523347c5d9efcee4d0174063c51b35ce7bfb` |
+| Version | 1.5.0 (code 30), package `com.gohar.store` |
+| Size | 17,311,389 bytes |
+| SHA-256 | `c833a75fdb82c084edd85e8c4ec1a7c00a4fe8fe76142590096ac0c2fb9c76b2` |
 | Signature | `apksigner verify` PASS, 1 signer, CN=Talha Gohar |
 | Certificate SHA-256 | `C0:C6:C3:F2:C8:B1:6B:9D:B8:6C:4A:47:4C:4B:D8:57:11:52:1C:BA:A2:4F:CC:C5:98:5F:B4:0B:53:FE:9B:D8` |
 | Alignment | `zipalign` verified |
-| Dex | `MainActivity` and `SelfUpdate` present in `classes.dex` |
+| Dex | `MainActivity` and `DownloadCounts` present in `classes.dex` |
 
 ---
 
@@ -316,6 +316,9 @@ Full steps, including the console's token setup, are in [PUBLISH-GUIDE.md](PUBLI
 | 1.4.6 | 25 | Manifest `<queries>` now lists all 9 catalogue apps, so installed apps show Update instead of Install on Android 11+; a stale cached download is no longer offered for install — `isDownloaded()` requires the saved versionCode to match the current one. |
 | 1.4.7 | 26 | Download counter on every app's detail page: a downloads chip (version/size/category row) fed by the store's own Cloudflare Pages Function + R2 JSON (`/api/downloads`); counts completed APK downloads only, starts at 0, never backfilled; chip hidden when the count is unknown (offline). |
 | 1.4.8 | 27 | Download counter FIXED: a missing key in a fetched counts map now means 0 instead of "unknown", so every app shows its count (the endpoint only lists apps with ≥1 download — before, no app showed a chip until its first download); the downloads chip also moved out of the scrolling chips row onto its own line below it, so it is always visible on a 360dp phone. |
+| 1.4.9 | 28 | Settings screen (theme, language, check for updates, about, sign out, clear downloaded files); bundled catalogue refreshed to live. |
+| 1.4.10 | 29 | Updates tab now sees all 12 apps — manifest `<queries>` now lists Murshid, Ashmawiyya and Lafz Khoj, so installed apps show Update instead of always Install. |
+| **1.5.0** | **30** | **Categories + sorting for 12 apps: category chips now show the per-category count and the All chip shows checked on first load; sort by store order (default), newest, most downloaded, or A–Z — the choice is saved; the category filter resets when switching tabs so it can no longer silently narrow the Updates tab. Logic hardening: a Gradle check (`verifyCatalogGuards`, wired into the release build) now fails the build if a catalogue package is missing from the manifest `<queries>` or the two `catalog.json` copies have drifted. Single featured app, so the hero is unchanged.** |
 
 ---
 

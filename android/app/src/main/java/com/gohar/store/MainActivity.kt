@@ -47,6 +47,14 @@ class MainActivity : AppCompatActivity() {
     private var query: String = ""
     private var category: String = ""
     private var tab: Tab = Tab.DISCOVER
+
+    /** List sort (v1.5.0). STORE_ORDER is the catalogue's own curated
+     * order and the default — upgrading changes nothing until the
+     * user picks a sort. The choice lives in the "ui" prefs (key
+     * "sort_order") so it survives restarts. */
+    private enum class SortOrder { STORE_ORDER, NEWEST, MOST_DOWNLOADED, A_TO_Z }
+
+    private var sortOrder: SortOrder = SortOrder.STORE_ORDER
     /** Skeleton pulse animator (C-52): created when the first-load
      * skeleton shows, cancelled when it hides / on destroy. */
     private var skeletonAnimator: ObjectAnimator? = null
@@ -240,6 +248,18 @@ class MainActivity : AppCompatActivity() {
             binding.swipe.setColorSchemeColors(spinnerColor.data)
         }
         binding.refreshButton.setOnClickListener { reload(manual = true) }
+        // List sort (v1.5.0): restore the saved choice (unknown or
+        // missing value = store order, the pre-1.5.0 behaviour).
+        sortOrder = when (
+            getSharedPreferences("ui", MODE_PRIVATE).getString("sort_order", null)
+        ) {
+            "newest" -> SortOrder.NEWEST
+            "downloads" -> SortOrder.MOST_DOWNLOADED
+            "az" -> SortOrder.A_TO_Z
+            else -> SortOrder.STORE_ORDER
+        }
+        binding.sortButton.setOnClickListener { showSortDialog() }
+        updateSortButton()
         AppDownloader.addListener(downloadListener)
 
         // Back on the home screen asks first — this is the root
@@ -257,7 +277,16 @@ class MainActivity : AppCompatActivity() {
         })
 
         binding.bottomNav.setOnItemSelectedListener { item ->
-            tab = if (item.itemId == R.id.nav_updates) Tab.UPDATES else Tab.DISCOVER
+            val newTab = if (item.itemId == R.id.nav_updates) Tab.UPDATES else Tab.DISCOVER
+            if (newTab != tab) {
+                tab = newTab
+                // The category filter belongs to Discover: the chips
+                // row is hidden on Updates, so a stale filter would
+                // silently narrow the updates list with no way to see
+                // or change it. Reset to All on every tab change.
+                category = getString(R.string.all_apps)
+                buildChips()
+            }
             refreshList()
             true
         }
@@ -403,6 +432,14 @@ class MainActivity : AppCompatActivity() {
                     query = ""
                     binding.search.setText("")
                 }
+                // Same "go home" rule for the category filter: the
+                // restored hero must show in an unfiltered list.
+                // (Switching from Updates already reset it via the
+                // tab listener; this covers Discover-with-a-filter.)
+                if (category != getString(R.string.all_apps)) {
+                    category = getString(R.string.all_apps)
+                    buildChips()
+                }
                 setHeroDismissed(false)
             }
             R.id.about_author -> startActivity(Intent(this, AboutActivity::class.java))
@@ -496,8 +533,12 @@ class MainActivity : AppCompatActivity() {
             // Download counter (v1.4.7): fetch all counts once per
             // catalogue load; DetailActivity reads the cache. A
             // cached map answers with no network, so this is cheap
-            // on every reload.
-            DownloadCounts.fetchCounts()
+            // on every reload. When sorting by Most downloaded, the
+            // list was sorted with all-zero counts until the fetch
+            // lands — refresh once it does.
+            DownloadCounts.fetchCounts {
+                if (sortOrder == SortOrder.MOST_DOWNLOADED) refreshList()
+            }
         }
         // In-app self-update (v1.4.1): the store checks its own
         // version on every reload — cold start and manual "Check for
@@ -537,10 +578,21 @@ class MainActivity : AppCompatActivity() {
     private fun buildChips() {
         val allLabel = getString(R.string.all_apps)
         val categories = listOf(allLabel) + catalog.apps.map { it.displayCategory() }.distinct()
+        // Normalise BEFORE building, so the All chip shows checked on
+        // first load. It used to stay unchecked: category started as
+        // "" and was only normalised after the chips were created.
+        if (category !in categories) category = allLabel
+        // Per-category counts (v1.5.0): each chip shows how many apps
+        // are in that category — e.g. "Books & Reference (6)".
+        // Reuses the existing category_count format ("%1$s (%2$d)").
+        // The raw name (not the label) stays the filter key, so the
+        // checked-state and tap logic below are unchanged.
+        val counts = catalog.apps.groupingBy { it.displayCategory() }.eachCount()
         binding.chipGroup.removeAllViews()
         for (name in categories) {
+            val count = if (name == allLabel) catalog.apps.size else counts[name] ?: 0
             val chip = Chip(this).apply {
-                text = name
+                text = getString(R.string.category_count, name, count)
                 isCheckable = true
                 isChecked = name == category
                 // Nastaliq needs a taller chip in the Urdu locale;
@@ -557,7 +609,52 @@ class MainActivity : AppCompatActivity() {
             }
             binding.chipGroup.addView(chip)
         }
-        if (category !in categories) category = allLabel
+    }
+
+    /** Sort control (v1.5.0): the sort button shows the current sort;
+     * tapping it opens a single-choice dialog. Same AlertDialog
+     * styling as the rest of the app (styleDialogButtons). */
+    private fun sortLabel(order: SortOrder): String = getString(
+        when (order) {
+            SortOrder.STORE_ORDER -> R.string.sort_store_order
+            SortOrder.NEWEST -> R.string.sort_newest
+            SortOrder.MOST_DOWNLOADED -> R.string.sort_most_downloaded
+            SortOrder.A_TO_Z -> R.string.sort_a_to_z
+        },
+    )
+
+    private fun updateSortButton() {
+        binding.sortButton.text = sortLabel(sortOrder)
+    }
+
+    private fun setSortOrder(order: SortOrder) {
+        sortOrder = order
+        getSharedPreferences("ui", MODE_PRIVATE).edit()
+            .putString(
+                "sort_order",
+                when (order) {
+                    SortOrder.NEWEST -> "newest"
+                    SortOrder.MOST_DOWNLOADED -> "downloads"
+                    SortOrder.A_TO_Z -> "az"
+                    SortOrder.STORE_ORDER -> "store"
+                },
+            ).apply()
+        updateSortButton()
+        refreshList()
+    }
+
+    private fun showSortDialog() {
+        val orders = SortOrder.entries.toTypedArray()
+        val labels = orders.map { sortLabel(it) }.toTypedArray()
+        AlertDialog.Builder(this)
+            .setTitle(R.string.sort_by)
+            .setSingleChoiceItems(labels, orders.indexOf(sortOrder)) { dialog, which ->
+                setSortOrder(orders[which])
+                dialog.dismiss()
+            }
+            .setNegativeButton(R.string.dialog_cancel, null)
+            .show()
+            .also { styleDialogButtons(it, destructive = false) }
     }
 
     private fun visibleApps(): List<StoreApp> {
@@ -578,10 +675,31 @@ class MainActivity : AppCompatActivity() {
                     it.displayCategory().contains(query, ignoreCase = true)
             }
         }
-        return list
+        // Sort (v1.5.0) applies AFTER filtering, so it never fights
+        // the category filter, the search, or the Updates tab — all
+        // three compose, in that order: tab -> category -> search
+        // -> sort.
+        return when (sortOrder) {
+            SortOrder.STORE_ORDER -> list
+            // Newest = most recently ADDED to the catalogue (reverse
+            // file order). The catalogue carries no per-app date, and
+            // versionCodes are not comparable across apps (Nigaarish
+            // 81 vs Lafz Khoj 2), so reverse addition order is the
+            // honest proxy.
+            SortOrder.NEWEST -> list.reversed()
+            // Missing key = a genuine 0 once fetched; null (not
+            // fetched yet) also counts as 0 here — reload() refreshes
+            // the list once the counts land. sortedByDescending is
+            // stable, so ties keep catalogue order.
+            SortOrder.MOST_DOWNLOADED ->
+                list.sortedByDescending { DownloadCounts.getCount(it.id) ?: 0 }
+            SortOrder.A_TO_Z ->
+                list.sortedWith(compareBy(String.CASE_INSENSITIVE_ORDER) { it.displayName() })
+        }
     }
 
     private fun refreshList() {
+        updateSortButton()
         val isDiscover = tab == Tab.DISCOVER
         binding.chipsScroll.visibility = if (isDiscover) View.VISIBLE else View.GONE
         val list = visibleApps()

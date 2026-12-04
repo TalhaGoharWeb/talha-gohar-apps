@@ -25,6 +25,12 @@
     <string name="download_paused_no_progress">ڈاؤن لوڈ رکا ہوا ہے — جاری رکھنے کے لیے جاری رکھیں دبائیں</string>
     <string name="download_failed">ڈاؤن لوڈ ناکام — دوبارہ کوشش کے لیے انسٹال دبائیں</string>
     <string name="check_for_updates">اپڈیٹس چیک کریں</string>
+    <!-- List sort (v1.5.0) -->
+    <string name="sort_by">ترتیب دیں</string>
+    <string name="sort_store_order">سٹور کی ترتیب</string>
+    <string name="sort_newest">نئی ترین</string>
+    <string name="sort_most_downloaded">زیادہ ڈاؤن لوڈ شدہ</string>
+    <string name="sort_a_to_z">ا تا ی</string>
     <string name="loading_catalogue">فہرست لوڈ ہو رہی ہے…</string>
     <string name="online_catalogue">اپڈیٹ شدہ %1$s · آن لائن فہرست</string>
     <string name="offline_catalogue">آف لائن فہرست · تازہ کرنے کے لیے اپڈیٹس چیک کریں</string>

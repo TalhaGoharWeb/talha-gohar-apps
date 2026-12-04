@@ -1,20 +1,25 @@
-# Talha Gohar Apps — personal app store (v1.4.8)
+# Talha Gohar Apps — personal app store (v1.5.0)
 
-**Status:** v1.4.8 built, verified and **released 2026-12-02**:
-package `com.gohar.store` v1.4.8 (code 27), targetSdk 36, minSdk 26.
+**Status:** v1.5.0 built, verified and **released 2026-12-04**:
+package `com.gohar.store` v1.5.0 (code 30), targetSdk 36, minSdk 26.
+Categories + sorting for 12 apps: category chips now show the
+per-category count and the All chip shows checked on first load; sort
+by store order (default), newest, most downloaded, or A–Z — the choice
+is saved in the "ui" prefs. The category filter resets when switching
+tabs, so it can no longer silently narrow the Updates tab. Logic
+hardening: a Gradle check (`verifyCatalogGuards`, wired into the
+release build via preBuild) fails the build if a catalogue package is
+missing from the manifest `<queries>` list or the two `catalog.json`
+copies have drifted — proven by deliberate fail-then-pass runs.
 Download counter on every app's detail page: a downloads chip on its
 own line below the version/size/category chips, fed by the store's own
 Cloudflare Pages Function + R2 JSON (`/api/downloads`); counts
-completed APK downloads only, starts at 0, never backfilled. v1.4.8
-fixes v1.4.7: a missing key in a fetched counts map now means 0
-(the endpoint only lists apps with ≥1 download), so every app shows
-its count, and the chip is no longer hidden off-screen in the
-scrolling chips row on narrow phones.
+completed APK downloads only, starts at 0, never backfilled.
 In-app self-update (checks `store-version.json` on launch / "Check for
 updates", downloads its own APK from R2, verifies SHA-256, installs
 from inside the app; all updates optional). Verified:
-17,287,095 B, apksigner PASS (same cert), MainActivity and DownloadCounts
-in classes.dex, zipalign OK, SHA-256 `09010e634e4b23de670fd85401b9523347c5d9efcee4d0174063c51b35ce7bfb`.
+17,311,389 B, apksigner PASS (same cert), MainActivity and DownloadCounts
+in classes.dex, zipalign OK, SHA-256 `c833a75fdb82c084edd85e8c4ec1a7c00a4fe8fe76142590096ac0c2fb9c76b2`.
 Repo: `TalhaGoharWeb/talha-gohar-apps` (public, source + `catalog.json`).
 **Phone acceptance still pending** — install it on a real phone and
 confirm the tagline change (design docs are untracked; they live in

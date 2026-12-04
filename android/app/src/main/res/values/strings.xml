@@ -25,6 +25,12 @@
     <string name="download_paused_no_progress">Download paused — tap Resume to continue</string>
     <string name="download_failed">Download failed — tap Install to retry</string>
     <string name="check_for_updates">Check for updates</string>
+    <!-- List sort (v1.5.0) -->
+    <string name="sort_by">Sort by</string>
+    <string name="sort_store_order">Store order</string>
+    <string name="sort_newest">Newest</string>
+    <string name="sort_most_downloaded">Most downloaded</string>
+    <string name="sort_a_to_z">A–Z</string>
     <string name="loading_catalogue">Loading catalogue…</string>
     <string name="online_catalogue">Updated %1$s · online catalogue</string>
     <string name="offline_catalogue">Offline catalogue · check for updates to refresh</string>
