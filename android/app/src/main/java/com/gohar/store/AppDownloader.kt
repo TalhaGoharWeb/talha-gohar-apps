@@ -402,4 +402,64 @@ object AppDownloader {
             .remove("vc_$appId")
             .apply()
     }
+
+    /** Files currently sitting in the downloads dir (.apk + .part). */
+    fun cachedDownloadFiles(context: Context): List<File> =
+        downloadsDir(context).listFiles()?.filter { it.isFile }?.toList() ?: emptyList()
+
+    /**
+     * Clear every cached download — the Settings screen's "Clear
+     * downloaded files". Deletes ALL .apk/.part files in the downloads
+     * dir AND every per-app download key (state_/bytes_/total_/url_/vc_)
+     * in the "downloads" prefs, so no app is left in a state that
+     * offers a stale file for install. Returns the bytes freed.
+     *
+     * Why the prefs matter, not just the files: stateFor() offers
+     * READY_TO_INSTALL whenever the persisted state is COMPLETE and
+     * the saved vc equals the current versionCode — the file check in
+     * isDownloaded() only asks that the file exists and is non-empty.
+     * A same-version bad file (Dec 2026: Drive's HTML warning page
+     * saved as the .apk) therefore passes both checks, and tapping
+     * Install would install it again. Clearing the state keys makes
+     * state() return IDLE, so isDownloaded() is false and stateFor()
+     * falls through to NOT_INSTALLED (or UPDATE_AVAILABLE when an
+     * older build is installed) — and the next tap on Install runs
+     * AppDownloader.start() fresh from the catalogue URL.
+     *
+     * A download in flight is asked to stop first (its thread deletes
+     * its own files and flips to IDLE on exit); the files are deleted
+     * here too, so nothing lingers either way.
+     */
+    fun clearAllDownloads(context: Context): Long {
+        jobs.values.forEach {
+            it.stopReason = StopReason.CANCEL
+            it.stopRequested = true
+        }
+        liveBytes.clear()
+        liveTotal.clear()
+        var freed = 0L
+        cachedDownloadFiles(context).forEach { file ->
+            freed += file.length()
+            file.delete()
+        }
+        val appIds = mutableSetOf<String>()
+        val editor = prefs(context).edit()
+        prefs(context).all.keys.forEach { key ->
+            val appId = when {
+                key.startsWith("state_") -> key.removePrefix("state_")
+                key.startsWith("bytes_") -> key.removePrefix("bytes_")
+                key.startsWith("total_") -> key.removePrefix("total_")
+                key.startsWith("url_") -> key.removePrefix("url_")
+                key.startsWith("vc_") -> key.removePrefix("vc_")
+                else -> null
+            }
+            if (appId != null) {
+                appIds += appId
+                editor.remove(key)
+            }
+        }
+        editor.apply()
+        appIds.forEach { notifyChanged(it) }
+        return freed
+    }
 }

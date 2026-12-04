@@ -211,6 +211,21 @@
     <string name="sign_out">Sign out</string>
     <string name="signed_in_as">Signed in as %1$s</string>
     <string name="signed_out">Signed out</string>
+    <!-- Settings screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_downloads">Downloads</string>
+    <string name="settings_downloads_summary">Downloaded files: %1$s (%2$d files)</string>
+    <string name="settings_downloads_empty">No downloaded files</string>
+    <string name="settings_clear_downloads">Clear downloaded files</string>
+    <string name="settings_clear_downloads_note">Removes downloaded app files from this phone, so the next Install downloads the app again. Installed apps are not affected.</string>
+    <string name="settings_clear_confirm_title">Clear downloaded files?</string>
+    <string name="settings_clear_confirm_message">All downloaded app files will be removed from this phone. Installed apps are not affected, and the next Install will download the app again.</string>
+    <string name="settings_clear_confirm">Clear</string>
+    <string name="settings_clear_done">Downloaded files cleared</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_updates">Updates</string>
+    <string name="settings_checking_updates">Checking for updates…</string>
     <string name="reset_owner_sign_in">Reset owner sign-in</string>
     <string name="reset_owner_confirm">Reset</string>
     <string name="reset_owner_message">This erases the owner sign-in on this phone. You will have to set it up again.</string>

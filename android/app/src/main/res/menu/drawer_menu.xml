@@ -24,6 +24,10 @@
             android:id="@+id/about_author"
             android:icon="@drawable/ic_info"
             android:title="@string/about_author" />
+        <item
+            android:id="@+id/settings"
+            android:icon="@drawable/ic_settings"
+            android:title="@string/settings_title" />
     </group>
     <group android:id="@+id/group_theme"
         android:checkableBehavior="single">

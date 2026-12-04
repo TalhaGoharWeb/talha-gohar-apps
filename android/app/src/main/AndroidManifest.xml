@@ -64,6 +64,12 @@
             android:parentActivityName=".MainActivity" />
 
         <activity
+            android:name=".SettingsActivity"
+            android:exported="false"
+            android:label="@string/settings_title"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
             android:name=".ScreenshotViewerActivity"
             android:exported="false"
             android:label="Screenshots" />

@@ -211,6 +211,21 @@
     <string name="sign_out">سائن آؤٹ کریں</string>
     <string name="signed_in_as">سائن ان: %1$s</string>
     <string name="signed_out">سائن آؤٹ ہو گیا</string>
+    <!-- سیٹنگز اسکرین -->
+    <string name="settings_title">سیٹنگز</string>
+    <string name="settings_downloads">ڈاؤن لوڈز</string>
+    <string name="settings_downloads_summary">ڈاؤن لوڈ شدہ فائلیں: %1$s (%2$d فائلیں)</string>
+    <string name="settings_downloads_empty">کوئی ڈاؤن لوڈ شدہ فائل نہیں</string>
+    <string name="settings_clear_downloads">ڈاؤن لوڈ شدہ فائلیں صاف کریں</string>
+    <string name="settings_clear_downloads_note">ڈاؤن لوڈ شدہ ایپ فائلیں اس فون سے ہٹا دیتا ہے، تاکہ اگلی بار انسٹال کرنے پر ایپ دوبارہ ڈاؤن لوڈ ہو۔ انسٹال شدہ ایپس متاثر نہیں ہوں گی۔</string>
+    <string name="settings_clear_confirm_title">ڈاؤن لوڈ شدہ فائلیں صاف کریں؟</string>
+    <string name="settings_clear_confirm_message">تمام ڈاؤن لوڈ شدہ ایپ فائلیں اس فون سے ہٹا دی جائیں گی۔ انسٹال شدہ ایپس متاثر نہیں ہوں گی، اور اگلی بار انسٹال کرنے پر ایپ دوبارہ ڈاؤن لوڈ ہوگی۔</string>
+    <string name="settings_clear_confirm">صاف کریں</string>
+    <string name="settings_clear_done">ڈاؤن لوڈ شدہ فائلیں صاف کر دی گئیں</string>
+    <string name="settings_appearance">ظاہری شکل</string>
+    <string name="settings_language">زبان</string>
+    <string name="settings_updates">اپڈیٹس</string>
+    <string name="settings_checking_updates">اپڈیٹس چیک ہو رہی ہیں…</string>
     <string name="reset_owner_sign_in">مالک سائن ان ری سیٹ کریں</string>
     <string name="reset_owner_confirm">ری سیٹ کریں</string>
     <string name="reset_owner_message">یہ اس فون پر مالک سائن ان مٹا دے گا۔ آپ کو دوبارہ سیٹ اپ کرنا ہوگا۔</string>

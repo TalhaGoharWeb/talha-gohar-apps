@@ -406,6 +406,7 @@ class MainActivity : AppCompatActivity() {
                 setHeroDismissed(false)
             }
             R.id.about_author -> startActivity(Intent(this, AboutActivity::class.java))
+            R.id.settings -> startActivity(Intent(this, SettingsActivity::class.java))
             R.id.owner_sign_out -> {
                 AuthManager.signOut(this)
                 ToastHelper.show(this, ToastHelper.Type.INFO, R.string.signed_out)
