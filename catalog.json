@@ -229,7 +229,7 @@
       "comingSoonUr": null
     },
     {
-      "apkUrl": "https:\/\/pub-09b2fad128814556b8c724128df2264e.r2.dev\/matn-al-akhdari-1.3.5-11.apk",
+      "apkUrl": "https:\/\/pub-09b2fad128814556b8c724128df2264e.r2.dev\/matn-al-akhdari-v1.3.6-12.apk",
       "category": "Books & Reference",
       "description": "Mukhtasar al-Akhdari is where generations of Maliki students have begun \u2014 a short classical primer by Shaykh Abd al-Rahman al-Akhdari (d. 983H) on the first duties of the Muslim: purification, prayer, and forgetfulness in prayer. This app brings the whole book to your phone: the Arabic matn line by line, with Urdu and English translations beneath each line, and 255 short Sharh notes to open up the meaning. Read in three modes \u2014 matn only, matn with translation, or translation only \u2014 search all 380 lines, bookmark passages, and pick up where you left off. Free, fully offline, no account, no ads.",
       "developer": "Muhammad Talha Bin Fareed",
@@ -251,26 +251,26 @@
         "https://raw.githubusercontent.com/TalhaGoharWeb/talha-gohar-apps/main/screenshots/matn-al-akhdari/06-settings-dark-v2.jpg",
         "https://raw.githubusercontent.com/TalhaGoharWeb/talha-gohar-apps/main/screenshots/matn-al-akhdari/07-reader-dark-english-v2.jpg"
       ],
-      "sizeBytes": 73984085,
+      "sizeBytes": 74536597,
       "tagline": "The classical Maliki primer \u2014 Arabic matn with Urdu and English, line by line.",
-      "versionCode": 11,
-      "versionName": "1.3.5",
+      "versionCode": 12,
+      "versionName": "1.3.6",
       "whatsNew": [
-        "Reader jumps back to the top when you move to the next passage",
-        "Arabic quotations inside Urdu Sharh notes now render in clear Naskh script"
+        "About screen rewritten — improved book introduction, About the author, and About the translator",
+        "New Translation and Editorial Attribution section on the About screen"
       ],
       "iconColor2": "#C9A227",
       "taglineUr": "\u0645\u0627\u0644\u06a9\u06cc \u0641\u0642\u06c1 \u06a9\u06cc \u06a9\u0644\u0627\u0633\u06cc\u06a9\u06cc \u0645\u062e\u062a\u0635\u0631 \u06a9\u062a\u0627\u0628 \u2014 \u0639\u0631\u0628\u06cc \u0645\u062a\u0646\u060c \u0633\u0637\u0631 \u0628\u06c1 \u0633\u0637\u0631 \u0627\u0631\u062f\u0648 \u0627\u0648\u0631 \u0627\u0646\u06af\u0631\u06cc\u0632\u06cc \u062a\u0631\u062c\u0645\u06d2 \u06a9\u06d2 \u0633\u0627\u062a\u06be\u06d4",
       "descriptionUr": "\u0645\u062e\u062a\u0635\u0631 \u0627\u0644\u0627\u062e\u0636\u0631\u06cc \u0645\u0627\u0644\u06a9\u06cc \u0641\u0642\u06c1 \u06a9\u06cc \u0648\u06c1 \u06a9\u0644\u0627\u0633\u06cc\u06a9\u06cc \u0645\u062e\u062a\u0635\u0631 \u06a9\u062a\u0627\u0628 \u06c1\u06d2 \u062c\u0633 \u0633\u06d2 \u0646\u0633\u0644 \u062f\u0631 \u0646\u0633\u0644 \u0637\u0644\u0628\u06c1 \u0646\u06d2 \u0627\u067e\u0646\u06d2 \u0633\u0641\u0631 \u06a9\u0627 \u0622\u063a\u0627\u0632 \u06a9\u06cc\u0627 \u2014 \u0634\u06cc\u062e \u0639\u0628\u062f \u0627\u0644\u0631\u062d\u0645\u0646 \u0627\u0644\u0627\u062e\u0636\u0631\u06cc (\u0648\u0641\u0627\u062a 983\u06be) \u06a9\u06cc \u062a\u0635\u0646\u06cc\u0641\u060c \u0645\u0633\u0644\u0645\u0627\u0646 \u06a9\u06d2 \u0627\u0648\u0644\u06cc\u0646 \u0641\u0631\u0627\u0626\u0636\u060c \u0637\u06c1\u0627\u0631\u062a\u060c \u0646\u0645\u0627\u0632 \u0627\u0648\u0631 \u0633\u06c1\u0648 \u06a9\u06d2 \u0628\u0627\u0631\u06d2 \u0645\u06cc\u06ba\u06d4 \u06cc\u06c1 \u0627\u06cc\u067e \u067e\u0648\u0631\u06cc \u06a9\u062a\u0627\u0628 \u0622\u067e \u06a9\u06d2 \u0641\u0648\u0646 \u067e\u0631 \u0644\u06d2 \u0622\u0626\u06cc \u06c1\u06d2: \u0639\u0631\u0628\u06cc \u0645\u062a\u0646 \u0633\u0637\u0631 \u0628\u06c1 \u0633\u0637\u0631\u060c \u06c1\u0631 \u0633\u0637\u0631 \u06a9\u06d2 \u0646\u06cc\u0686\u06d2 \u0627\u0631\u062f\u0648 \u0627\u0648\u0631 \u0627\u0646\u06af\u0631\u06cc\u0632\u06cc \u062a\u0631\u062c\u0645\u06c1\u060c \u0627\u0648\u0631 \u0645\u0639\u0646\u06cc \u06a9\u06be\u0648\u0644\u0646\u06d2 \u0648\u0627\u0644\u06cc 255 \u0645\u062e\u062a\u0635\u0631 \u0634\u0631\u062d\u06cc \u0646\u0648\u0679\u0633\u06d4 \u062a\u06cc\u0646 \u0627\u0646\u062f\u0627\u0632 \u0645\u06cc\u06ba \u067e\u0691\u06be\u06cc\u06ba \u2014 \u0635\u0631\u0641 \u0645\u062a\u0646\u060c \u0645\u062a\u0646 \u062a\u0631\u062c\u0645\u06d2 \u06a9\u06d2 \u0633\u0627\u062a\u06be\u060c \u06cc\u0627 \u0635\u0631\u0641 \u062a\u0631\u062c\u0645\u06c1 \u2014 \u062a\u0645\u0627\u0645 380 \u0633\u0637\u0631\u0648\u06ba \u0645\u06cc\u06ba \u062a\u0644\u0627\u0634 \u06a9\u0631\u06cc\u06ba\u060c \u067e\u0633\u0646\u062f\u06cc\u062f\u06c1 \u0645\u0642\u0627\u0645\u0627\u062a \u0645\u062d\u0641\u0648\u0638 \u06a9\u0631\u06cc\u06ba \u0627\u0648\u0631 \u062c\u06c1\u0627\u06ba \u0686\u06be\u0648\u0691\u0627 \u062a\u06be\u0627 \u0648\u06c1\u06cc\u06ba \u0633\u06d2 \u062c\u0627\u0631\u06cc \u0631\u06a9\u06be\u06cc\u06ba\u06d4 \u0645\u0641\u062a\u060c \u0645\u06a9\u0645\u0644 \u0622\u0641 \u0644\u0627\u0626\u0646\u060c \u0646\u06c1 \u0627\u06a9\u0627\u0624\u0646\u0679 \u06a9\u06cc \u0636\u0631\u0648\u0631\u062a\u060c \u0646\u06c1 \u0627\u0634\u062a\u06c1\u0627\u0631\u06d4",
       "categoryUr": "\u06a9\u062a\u0628 \u0648 \u062d\u0648\u0627\u0644\u06c1",
       "whatsNewUr": [
-        "اگلی عبارت پر جاتے ہی قاری اوپر سے شروع ہوتا ہے",
-        "اردو شرحی نوٹس میں عربی اقتباسات اب واضح نسخ رسم الخط میں دکھائی دیتے ہیں"
+        "تعارفی اسکرین نئی تحریر — کتاب کا بہتر تعارف، مصنف اور مترجم کے بارے میں",
+        "تعارف اسکرین پر ترجمہ و تدوین سے متعلق نیا حصہ"
       ],
       "comingSoonUr": null
     },
     {
-      "apkUrl": "https:\/\/pub-09b2fad128814556b8c724128df2264e.r2.dev\/matn-al-ashmawiyya-v0.1.4.apk",
+      "apkUrl": "https:\/\/pub-09b2fad128814556b8c724128df2264e.r2.dev\/matn-al-ashmawiyya-v0.1.5.apk",
       "category": "Books & Reference",
       "description": "Matn al-Ashmawiyya is a short classical primer by Imam 'Abd al-Bari al-Ashmawi al-Rifa'i. This app brings the whole book to your phone: the Arabic matn from the printed edition (edited by Dr Nayif b. 'Abd al-Rahman Al al-Shaykh Mubarak, al-Ahsa 1433H), passage by passage, with Urdu and English translations beneath each passage, and 190 short Sharh notes to open up the meaning. Read in three modes \u2014 matn only, matn with translation, or translation only \u2014 search the full text, bookmark passages and single lines, copy any line, and save your own notes on any line. Free, fully offline, no account, no ads.",
       "developer": "Muhammad Talha Bin Fareed",
@@ -284,26 +284,24 @@
       "nameUr": "متن العشماویہ",
       "packageName": "com.talhagohar.matnashmawiyya",
       "screenshots": [],
-      "sizeBytes": 55221250,
+      "sizeBytes": 56139238,
       "tagline": "The classical primer \u2014 Arabic matn with Urdu and English, passage by passage.",
-      "versionCode": 5,
-      "versionName": "0.1.4",
+      "versionCode": 6,
+      "versionName": "0.1.5",
       "whatsNew": [
-        "Reader jumps back to the top when you move to the next passage",
-        "Arabic quotations inside Urdu Sharh notes now render in clear Naskh script"
+        "About screen rewritten — improved book introduction, About the author, and About the translator"
       ],
       "iconColor2": "#C9A227",
       "taglineUr": "کلاسیکی مختصر کتاب \u2014 عربی متن، عبارت بہ عبارت اردو اور انگریزی ترجمے کے ساتھ۔",
       "descriptionUr": "متن العشماویہ امام عبد الباری العشماوی الرفاعی کی ایک مختصر کلاسیکی کتاب ہے۔ یہ ایپ پوری کتاب آپ کے فون پر لے آئی ہے: مطبوعہ نسخے سے عربی متن (تحقیق ڈاکٹر نایف بن عبد الرحمن آل الشیخ مبارک، الاحساء 1433ھ)، عبارت بہ عبارت، ہر عبارت کے نیچے اردو اور انگریزی ترجمہ، اور معنی کھولنے والے 190 مختصر شرحی نوٹس۔ تین انداز میں پڑھیں \u2014 صرف متن، متن ترجمے کے ساتھ، یا صرف ترجمہ \u2014 مکمل متن میں تلاش کریں، پسندیدہ مقامات اور سطریں محفوظ کریں، کسی بھی سطر کو کاپی کریں اور کسی بھی سطر پر اپنا نوٹ لکھیں۔ مفت، مکمل آف لائن، نہ اکاؤنٹ کی ضرورت، نہ اشتہار۔",
       "categoryUr": "کتب و حوالہ",
       "whatsNewUr": [
-        "اگلی عبارت پر جاتے ہی قاری اوپر سے شروع ہوتا ہے",
-        "اردو شرحی نوٹس میں عربی اقتباسات اب واضح نسخ رسم الخط میں دکھائی دیتے ہیں"
+        "تعارفی اسکرین نئی تحریر — کتاب کا بہتر تعارف، مصنف اور مترجم کے بارے میں"
       ],
       "comingSoonUr": null
     },
     {
-      "apkUrl": "https:\/\/pub-09b2fad128814556b8c724128df2264e.r2.dev\/murshid-al-muin-v0.1.1.apk",
+      "apkUrl": "https:\/\/pub-09b2fad128814556b8c724128df2264e.r2.dev\/murshid-al-muin-v0.1.2.apk",
       "category": "Books & Reference",
       "comingSoon": null,
       "description": "Murshid al-Mu'in is the famous versified primer by Imam 'Abd al-Wahid ibn 'Ashir (d. 1040H): 317 verses of rajaz gathering what a believer needs — Ash'ari creed, Maliki fiqh of worship, and Junaydi tasawwuf. This app brings the whole poem to your phone, verse by verse: the Arabic couplet, with Urdu and fresh English translations beneath each verse, and 554 short Sharh notes from Sidi Mayyara's al-Durr al-Thamin to open up the meaning. Read in three modes — matn only, matn with translation, or translation only — search the full text, bookmark verses, copy any verse, and save your own notes on any verse. Free, fully offline, no account, no ads.",
@@ -318,25 +316,21 @@
       "nameUr": "مرشد المعین",
       "packageName": "com.talhagohar.murshidmuin",
       "screenshots": [],
-      "sizeBytes": 55021468,
+      "sizeBytes": 55968804,
       "tagline": "The guiding helper — 317 verses of creed, fiqh and tasawwuf, verse by verse.",
-      "versionCode": 2,
-      "versionName": "0.1.1",
+      "versionCode": 3,
+      "versionName": "0.1.2",
       "whatsNew": [
-        "Reader jumps back to the top when you move to the next verse",
-        "Launcher icon fixed — the full logo now shows, nothing cropped",
-        "Splash screen now shows the avatar logo at the bottom",
-        "Arabic quotations inside Urdu Sharh notes now render in clear Naskh script"
+        "About screen rewritten — improved book introduction, About the author, and About the translator",
+        "New content refresh — pull the latest approved text and notes from the server"
       ],
       "iconColor2": "#C9A227",
       "taglineUr": "رہنما مددگار — عقیدہ، فقہ اور تصوف کے 317 اشعار، شعر بہ شعر۔",
       "descriptionUr": "مرشد المعین امام عبد الواحد بن عاشر رحمہ اللہ (متوفی 1040ھ) کی مشہور منظوم کتاب ہے: رجز کے 317 اشعار جن میں مومن کی ضرورت کا علم جمع ہے — اشعری عقیدہ، مالکی فقہِ عبادات اور جنیدی تصوف۔ یہ ایپ پوری نظم آپ کے فون پر لے آئی ہے، شعر بہ شعر: عربی شعر، اس کے نیچے اردو اور نیا انگریزی ترجمہ، اور معنی کھولنے والے سیدی میارہ کی الدر الثمین سے 554 مختصر شرحی نوٹس۔ تین انداز میں پڑھیں — صرف متن، متن ترجمے کے ساتھ، یا صرف ترجمہ — مکمل متن میں تلاش کریں، اشعار بک مارک کریں، کسی بھی شعر کو کاپی کریں اور کسی بھی شعر پر اپنا نوٹ لکھیں۔ مفت، مکمل آف لائن، نہ اکاؤنٹ کی ضرورت، نہ اشتہار۔",
       "categoryUr": "کتب و حوالہ",
       "whatsNewUr": [
-        "اگلے شعر پر جاتے ہی قاری اوپر سے شروع ہوتا ہے",
-        "لانچر آئیکن درست — پورا لوگو دکھائی دیتا ہے، کچھ کٹا ہوا نہیں",
-        "اسپلش اسکرین پر نیچے اوتار لوگو دکھائی دیتا ہے",
-        "اردو شرحی نوٹس میں عربی اقتباسات اب واضح نسخ رسم الخط میں دکھائی دیتے ہیں"
+        "تعارفی اسکرین نئی تحریر — کتاب کا بہتر تعارف، مصنف اور مترجم کے بارے میں",
+        "مواد تازہ کرنے کی سہولت — سرور سے تازہ ترین منظور شدہ متن اور نوٹس حاصل کریں"
       ],
       "comingSoonUr": null
     },
