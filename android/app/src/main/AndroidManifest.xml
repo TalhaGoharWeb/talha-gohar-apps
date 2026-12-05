@@ -38,6 +38,15 @@
         <package android:name="com.talhagohar.matnashmawiyya" />
         <package android:name="com.talhagohar.murshidmuin" />
         <package android:name="com.talhagohar.lafzkhoj" />
+        <!-- v1.5.1 (2026-12-05): Tower Master and Al-Muqaddimat were
+             missing from <queries> — same rule as v1.3.14 / v1.4.6 /
+             v1.4.10: every catalogue package must be listed, or
+             getPackageInfo() throws NameNotFoundException on Android 11+
+             and the store can never see the app as installed (no Open,
+             no Update — always Install, and the Updates tab never
+             lists it). -->
+        <package android:name="com.talhagohar.towermaster" />
+        <package android:name="com.talhagohar.matnmuqaddimat" />
     </queries>
 
     <application
