@@ -478,10 +478,45 @@
         "لفظوں کے معنی اب نستعلیق فونٹ میں، اور گیم خود اپ ڈیٹ چیک کرے گی"
       ],
       "comingSoonUr": null
+    },
+    {
+      "apkUrl": "https:\/\/pub-09b2fad128814556b8c724128df2264e.r2.dev\/tower-master-v1.0.1.apk",
+      "category": "Games",
+      "categoryUr": "کھیل",
+      "comingSoon": null,
+      "comingSoonUr": null,
+      "description": "Tower Master is a physics tower-stacking game: a crane swings blocks over the tower — tap at the right moment to drop each one and build as high as you can without toppling it. Real Matter.js rigid-body physics: blocks collide, rotate, slide, wobble and topple. Seven block shapes and six materials — timber, steel, concrete, foam, rubber and ice — plus special heavy, light, bouncy, slippery and reinforced blocks as the crane speeds up. Three lives, height in metres, best height saved, combo scoring, height milestones, a smooth follow camera, sounds and music, and pause. Free, fully offline, no account, no ads.",
+      "descriptionUr": "ٹاور ماسٹر ایک طبیعیاتی مینار بنانے کا کھیل ہے: کرین بلاکس کو مینار کے اوپر جھلاتی ہے — صحیح وقت پر اسکرین کو چھو کر ہر بلاک گرائیں اور مینار کو گرائے بغیر جتنا اونچا ہو سکے بنائیں۔ حقیقی طبیعیات: بلاکس ٹکراتے ہیں، گھومتے ہیں، پھسلتے ہیں اور ڈگمگاتے ہیں۔ سات اشکال اور چھ مواد — لکڑی، اسٹیل، کنکریٹ، فوم، ربڑ اور برف — اور کرین کی رفتار بڑھنے پر خاص بھاری، ہلکے، اچھلنے والے، پھسلنے والے اور مضبوط بلاکس۔ تین جانیں، میٹر میں اونچائی، بہترین اونچائی محفوظ، کمبو اسکور، سنگِ میل، ہموار کیمرہ، آوازیں اور موسیقی، اور توقف۔ مفت، مکمل آف لائن، نہ اکاؤنٹ کی ضرورت، نہ اشتہار۔",
+      "developer": "Muhammad Talha Bin Fareed",
+      "featured": false,
+      "iconColor": "#1A425B",
+      "iconColor2": "#C9A227",
+      "iconLetter": "T",
+      "iconUrl": "https:\/\/raw.githubusercontent.com\/TalhaGoharWeb\/talha-gohar-apps\/main\/icons\/tower-master.png",
+      "id": "tower-master",
+      "minSdk": 24,
+      "minVersionCode": 2,
+      "name": "Tower Master",
+      "nameUr": "ٹاور ماسٹر",
+      "packageName": "com.talhagohar.towermaster",
+      "screenshots": [],
+      "sizeBytes": 295784,
+      "tagline": "Drop swinging blocks from the crane. Stack them high. Don't let the tower fall.",
+      "taglineUr": "کرین سے جھولتے بلاکس گرائیں۔ اونچا مینار بنائیں۔ مینار گرنے نہ دیں۔",
+      "versionCode": 2,
+      "versionName": "1.0.1",
+      "whatsNew": [
+        "First store release",
+        "HUD fixed for Android phones — Height, Best and Score no longer overlap"
+      ],
+      "whatsNewUr": [
+        "پہلی اسٹور ریلیز",
+        "اینڈرائیڈ فونز کے لیے ہیڈر درست — اونچائی، بہترین اور اسکور اب ایک دوسرے پر نہیں آتے"
+      ]
     }
   ],
   "catalogVersion": 1,
   "storeName": "Talha Gohar Apps",
   "tagline": "Free apps by Muhammad Talha Bin Fareed.",
-  "updated": "2026-12-04"
+  "updated": "2026-12-05"
 }
