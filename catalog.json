@@ -160,7 +160,7 @@
       "comingSoonUr": null
     },
     {
-      "apkUrl": "https:\/\/github.com\/TalhaGoharWeb\/maliki-prayer-times-app\/releases\/download\/v1.3.10+16\/maliki-prayer-times-v1.3.10+16.apk",
+      "apkUrl": "https:\/\/pub-09b2fad128814556b8c724128df2264e.r2.dev\/maliki-prayer-times-v1.4.6.apk",
       "category": "Lifestyle",
       "description": "Maliki Prayer Times gives prayer times by Maliki fiqh, with separate ikhtiyari and daruri times for every prayer. It offers azan notifications, a qaza tracker, travel guidance for qasr and jama, a qibla compass and a monthly timetable — in Urdu, English, Arabic and French. Free, fully offline, no account needed.",
       "developer": "Muhammad Talha Bin Fareed",
@@ -174,21 +174,25 @@
       "nameUr": "مالکی نماز کے اوقات",
       "packageName": "com.talhagohar.malikiprayertimes",
       "screenshots": [],
-      "sizeBytes": 72114101,
+      "sizeBytes": 72724718,
       "tagline": "Prayer times by Maliki fiqh — free and offline.",
-      "versionCode": 16,
-      "versionName": "1.3.10",
+      "versionCode": 23,
+      "versionName": "1.4.6",
       "whatsNew": [
-        "Beep alerts now use alarm audio, so they are heard in silent mode and Do Not Disturb",
-        "Test notification text now matches the selected sound instead of always saying adhan"
+        "Daily Qada reminder now actually fires — set a time in the planner and the reminder arrives",
+        "Qibla screen now tells you how far to turn left or right, with a Kaaba-centred view",
+        "Monthly calendar now shows dates only — tap a day for all prayer times",
+        "New Home design with prayer windows and a new logo"
       ],
       "iconColor2": "#2E7682",
       "taglineUr": "مالکی فقہ کے مطابق نماز کے اوقات — مفت اور آف لائن۔",
       "descriptionUr": "مالکی نماز کے اوقات مالکی فقہ کے مطابق نماز کے اوقات بتاتی ہے، ہر نماز کے لیے اختیاری اور ضروری وقت الگ الگ۔ اس میں اذان کی اطلاع، قضا ٹریکر، سفر میں قصر و جمع کی رہنمائی، قبلہ نما اور ماہانہ جدول شامل ہیں — اردو، انگریزی، عربی اور فرانسیسی میں۔ مفت، مکمل آف لائن، کسی اکاؤنٹ کی ضرورت نہیں۔",
       "categoryUr": "طرزِ زندگی",
       "whatsNewUr": [
-        "بیپ کی آواز اب الارم کی آواز کے طور پر بجے گی، اس لیے خاموش موڈ اور ڈو ناٹ ڈسٹرب میں بھی سنائی دے گی",
-        "جانچ کی اطلاع کا متن اب منتخب آواز کے مطابق ہے — بیپ پر اذان نہیں لکھا جاتا"
+        "روزانہ قضا کی یاد دہانی اب واقعی آتی ہے — منصوبہ ساز میں وقت لگائیں اور یاد دہانی ملے گی",
+        "قبلہ اسکرین اب بتاتی ہے کہ دائیں یا بائیں کتنا مڑنا ہے، اور کعبہ والا منظر بھی ہے",
+        "ماہانہ کیلنڈر میں اب صرف تاریخیں ہیں — کسی دن پر کلک کریں تو ساری نمازوں کے اوقات ملیں گے",
+        "نیا ہوم ڈیزائن، نماز کے اوقات کی ونڈو اور نیا لوگو"
       ],
       "comingSoonUr": null
     },
