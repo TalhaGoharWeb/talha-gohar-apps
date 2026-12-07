@@ -6,14 +6,14 @@
 
 **One store for all of Talha's Android apps — browse, download and update, like a small Play Store.**
 
-[![Latest release](https://img.shields.io/badge/release-v1.5.0-0B2545)](https://github.com/TalhaGoharWeb/talha-gohar-apps)
+[![Latest release](https://img.shields.io/badge/release-v1.5.2-0B2545)](https://github.com/TalhaGoharWeb/talha-gohar-apps)
 [![Android](https://img.shields.io/badge/Android-8.0%2B_API_26-brightgreen)](https://developer.android.com/about/versions/oreo)
 [![Kotlin](https://img.shields.io/badge/Kotlin-AGP_9.1-7F52FF)](https://kotlinlang.org/)
 [![Material 3](https://img.shields.io/badge/Material_3-1.12.0-6750A4)](https://m3.material.io/)
 [![Target SDK](https://img.shields.io/badge/targetSdk-36-blue)](https://developer.android.com/about/versions/16)
 [![Urdu](https://img.shields.io/badge/Urdu-Jameel_Noori_Nastaleeq-gold)](#features)
 
-**Latest release:** v1.5.0 (code 30) · Package `com.gohar.store` · Android 8.0+ · ~17 MB · Urdu name: **طلحہ گوہر ایپس**
+**Latest release:** v1.5.2 (code 32) · Package `com.gohar.store` · Android 8.0+ · ~17 MB · Urdu name: **طلحہ گوہر ایپس**
 
 </div>
 
@@ -209,17 +209,17 @@ zipalign -c -v 4 app/build/outputs/apk/release/app-release.apk
 sha256sum app/build/outputs/apk/release/app-release.apk
 ```
 
-**v1.5.0 reference values**
+**v1.5.2 reference values**
 
 | Check | Value |
 |---|---|
-| Version | 1.5.0 (code 30), package `com.gohar.store` |
-| Size | 17,311,389 bytes |
-| SHA-256 | `c833a75fdb82c084edd85e8c4ec1a7c00a4fe8fe76142590096ac0c2fb9c76b2` |
+| Version | 1.5.2 (code 32), package `com.gohar.store` |
+| Size | 17,317,188 bytes |
+| SHA-256 | `09d6741281b103fa2d232a174064e7c7a1ed4eb05592bf7cff9f187007a33a6c` |
 | Signature | `apksigner verify` PASS, 1 signer, CN=Talha Gohar |
 | Certificate SHA-256 | `C0:C6:C3:F2:C8:B1:6B:9D:B8:6C:4A:47:4C:4B:D8:57:11:52:1C:BA:A2:4F:CC:C5:98:5F:B4:0B:53:FE:9B:D8` |
 | Alignment | `zipalign` verified |
-| Dex | `MainActivity` and `DownloadCounts` present in `classes.dex` |
+| Dex | `MainActivity`, `DownloadCompleteReceiver` and `DownloadCounts` present in `classes.dex` |
 
 ---
 

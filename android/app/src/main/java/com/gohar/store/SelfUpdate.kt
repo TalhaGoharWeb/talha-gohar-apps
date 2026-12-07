@@ -350,14 +350,17 @@ object SelfUpdate {
             StoreActions.startDownload(activity, app)
             return
         }
-        StoreActions.startDownload(activity, app)
+        StoreActions.startDownload(activity, app, info.sha256)
         showProgressDialog(activity, app, info)
     }
 
-    /** Progress dialog: horizontal bar + % text, Pause/Resume
-     * (neutral, toggles in place) and Cancel (negative). Not
-     * cancellable by back-press — Cancel is the explicit way out, so
-     * the download can never run invisibly with no UI to stop it. */
+    /** Progress dialog: horizontal bar + % text, and Cancel
+     * (negative). Not cancellable by back-press — Cancel is the
+     * explicit way out, so the download can never run invisibly with
+     * no UI to stop it. No Pause button since v1.5.2: DownloadManager
+     * has no pause API (the old custom downloader's `.part` pause
+     * died with it); the system notification also shows progress and
+     * lets the user cancel from the shade. */
     private fun showProgressDialog(activity: AppCompatActivity, app: StoreApp, info: UpdateInfo) {
         activityRef = WeakReference(activity)
         activeInfo = info
@@ -406,7 +409,6 @@ object SelfUpdate {
         val dialog = AlertDialog.Builder(activity)
             .setTitle(R.string.self_update_downloading)
             .setView(content)
-            .setNeutralButton(R.string.pause_download, null)
             .setNegativeButton(R.string.cancel_download) { _, _ ->
                 StoreActions.cancelDownload(activity, app)
                 activeInfo = null
@@ -415,13 +417,6 @@ object SelfUpdate {
             .show()
             .also { styleDialogButtons(it, destructive = false) }
         progressDialog = dialog
-        // The neutral button must NOT dismiss the dialog — Pause
-        // toggles to Resume in place. Replacing its click listener
-        // after show() drops AlertDialog's default auto-dismiss for
-        // that button.
-        dialog.getButton(AlertDialog.BUTTON_NEUTRAL)?.setOnClickListener {
-            togglePause()
-        }
         dialog.setOnDismissListener {
             progressDialog = null
             progressActivity = null
@@ -432,24 +427,8 @@ object SelfUpdate {
         updateProgressDialog()
     }
 
-    private fun togglePause() {
-        val ctx = appContext ?: return
-        val app = progressApp ?: return
-        val activity = progressActivity?.takeIf { !it.isFinishing && !it.isDestroyed }
-        if (AppDownloader.state(ctx, STORE_ID) == DownloadState.PAUSED) {
-            // Same wrapper the rows use: resumes the .part. With no
-            // live Activity, start the downloader directly (it needs
-            // no UI, and the permission was already checked when the
-            // download first started).
-            if (activity != null) StoreActions.resumeDownload(activity, app)
-            else AppDownloader.start(ctx, app, resume = true)
-        } else {
-            AppDownloader.pause(ctx, STORE_ID)
-        }
-    }
-
     private fun updateProgressDialog() {
-        val dialog = progressDialog ?: return
+        if (progressDialog == null) return
         val activity = progressActivity ?: return
         if (activity.isFinishing || activity.isDestroyed) return
         val ctx = appContext ?: return
@@ -465,10 +444,6 @@ object SelfUpdate {
             bar.progress = progress
             text.text = activity.getString(R.string.downloading_progress, progress)
         }
-        val paused = AppDownloader.state(ctx, STORE_ID) == DownloadState.PAUSED
-        dialog.getButton(AlertDialog.BUTTON_NEUTRAL)?.setText(
-            if (paused) R.string.resume_download else R.string.pause_download,
-        )
     }
 
     /** AppDownloader state changes for the store id, on the main

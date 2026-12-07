@@ -66,16 +66,10 @@ class DetailActivity : AppCompatActivity() {
         }
         AppDownloader.addListener(downloadListener)
 
-        binding.downloadPauseButton.setOnClickListener {
-            app?.let {
-                if (StoreActions.stateFor(this, it) == AppState.PAUSED) {
-                    StoreActions.resumeDownload(this, it)
-                } else {
-                    StoreActions.pauseDownload(this, it)
-                }
-                refreshState()
-            }
-        }
+        // No Pause button since v1.5.2: DownloadManager has no pause
+        // API. Cancel is the only in-flight control; a legacy PAUSED
+        // download (v1.5.1 or earlier) is resumed from the main
+        // action button instead.
         binding.downloadCancelButton.setOnClickListener {
             app?.let {
                 StoreActions.cancelDownload(this, it)
@@ -305,11 +299,6 @@ class DetailActivity : AppCompatActivity() {
                 else getString(R.string.downloading)
             }
             binding.downloadControls.visibility = View.VISIBLE
-            binding.downloadPauseButton.text = if (state == AppState.PAUSED) {
-                getString(R.string.resume_download)
-            } else {
-                getString(R.string.pause_download)
-            }
         } else {
             binding.downloadProgress.visibility = View.GONE
             binding.downloadControls.visibility = View.GONE

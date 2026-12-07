@@ -144,8 +144,9 @@
             android:progressTint="@color/gohar_teal"
             android:visibility="gone" />
 
-        <!-- Pause / Resume / Cancel — only while a download is active
-             or paused. -->
+        <!-- Cancel — only while a download is active or paused.
+             No Pause button since v1.5.2: DownloadManager has no
+             pause API. -->
         <LinearLayout
             android:id="@+id/downloadControls"
             android:layout_width="match_parent"
@@ -157,14 +158,6 @@
             android:gravity="end"
             android:orientation="horizontal"
             android:visibility="gone">
-
-            <com.google.android.material.button.MaterialButton
-                android:id="@+id/downloadPauseButton"
-                style="@style/Widget.Material3.Button.TextButton"
-                android:layout_width="wrap_content"
-                android:layout_height="@dimen/hero_button_height"
-                android:text="@string/pause_download"
-                android:textAppearance="@style/TextAppearance.GoharStore.LabelL" />
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/downloadCancelButton"

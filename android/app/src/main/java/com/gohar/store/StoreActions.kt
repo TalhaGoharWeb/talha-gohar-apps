@@ -89,7 +89,7 @@ object StoreActions {
     fun isDownloaded(context: Context, app: StoreApp): Boolean =
         AppDownloader.isDownloaded(context, app)
 
-    fun startDownload(context: Context, app: StoreApp) {
+    fun startDownload(context: Context, app: StoreApp, expectedSha256: String? = null) {
         val url = app.downloadUrl()
         if (url.isNullOrBlank()) {
             ToastHelper.show(
@@ -110,22 +110,24 @@ object StoreActions {
             return
         }
         legacyApkFile(context, app).delete()
-        // resume=true: a failed or paused attempt continues its .part;
-        // a fresh download has no .part, so this is also a clean start.
-        AppDownloader.start(context, app, resume = true)
+        // resume=true: a failed attempt starts a fresh DownloadManager
+        // download (the manager itself resumes across process death
+        // and network drops). [expectedSha256] is the store
+        // self-update's checksum; catalogue apps have none.
+        AppDownloader.start(context, app, resume = true, expectedSha256 = expectedSha256)
         ToastHelper.show(
             context, ToastHelper.Type.INFO,
             context.getString(R.string.downloading_app, app.name),
         )
     }
 
-    /** Resume a paused download (same as starting — the .part is kept). */
+    /** Resume a download. Since v1.5.2 this only ever fires for a
+     * PAUSED state left by v1.5.1 or earlier (DownloadManager has no
+     * pause, so no new download pauses): the old `.part` cannot be
+     * resumed by DownloadManager, so Resume starts a fresh download
+     * of the same version. */
     fun resumeDownload(context: Context, app: StoreApp) {
         startDownload(context, app)
-    }
-
-    fun pauseDownload(context: Context, app: StoreApp) {
-        AppDownloader.pause(context, app.id)
     }
 
     fun cancelDownload(context: Context, app: StoreApp) {

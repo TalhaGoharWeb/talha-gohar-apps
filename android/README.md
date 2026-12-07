@@ -1,8 +1,18 @@
-# Talha Gohar Apps — personal app store (v1.5.0)
+# Talha Gohar Apps — personal app store (v1.5.2)
 
-**Status:** v1.5.0 built, verified and **released 2026-12-04**:
-package `com.gohar.store` v1.5.0 (code 30), targetSdk 36, minSdk 26.
-Categories + sorting for 12 apps: category chips now show the
+**Status:** v1.5.2 built, verified and **released 2026-12-07**:
+package `com.gohar.store` v1.5.2 (code 32), targetSdk 36, minSdk 26.
+Background downloads: APKs now download through the system
+DownloadManager, so a download finishes even if the user leaves the
+app or it is swiped away — a manifest receiver validates the file
+(size + APK magic, SHA-256 for the self-update), records the counter
+exactly once, and posts a "tap to install" notification when the
+store is not in the foreground. Pause/Resume are gone (DownloadManager
+has no pause API); Cancel still removes the download and its file.
+Downloads moved to the app's external files dir (the system service
+cannot write to cacheDir); a finished download from the old location
+is moved over once, lazily, so nobody re-downloads.
+Categories + sorting for 14 apps: category chips now show the
 per-category count and the All chip shows checked on first load; sort
 by store order (default), newest, most downloaded, or A–Z — the choice
 is saved in the "ui" prefs. The category filter resets when switching

@@ -18,12 +18,15 @@
     <string name="view_details">تفصیل دیکھیں</string>
     <string name="dismiss_featured">نمایاں ایپ بند کریں</string>
     <string name="show_featured">نمایاں ایپ دکھائیں</string>
-    <string name="pause_download">روکیں</string>
     <string name="resume_download">جاری رکھیں</string>
     <string name="cancel_download">منسوخ کریں</string>
     <string name="download_paused">رکا ہوا — %1$d%% ڈاؤن لوڈ ہو چکا</string>
     <string name="download_paused_no_progress">ڈاؤن لوڈ رکا ہوا ہے — جاری رکھنے کے لیے جاری رکھیں دبائیں</string>
     <string name="download_failed">ڈاؤن لوڈ ناکام — دوبارہ کوشش کے لیے انسٹال دبائیں</string>
+    <!-- Background downloads (v1.5.2) -->
+    <string name="download_channel_name">ڈاؤن لوڈز</string>
+    <string name="download_complete_title">ڈاؤن لوڈ مکمل</string>
+    <string name="download_complete_tap_install">%1$s انسٹال کرنے کے لیے ٹیپ کریں</string>
     <string name="check_for_updates">اپڈیٹس چیک کریں</string>
     <!-- List sort (v1.5.0) -->
     <string name="sort_by">ترتیب دیں</string>

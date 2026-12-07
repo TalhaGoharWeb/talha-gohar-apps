@@ -1,5 +1,6 @@
 package com.gohar.store
 
+import android.content.Context
 import android.os.Handler
 import android.os.Looper
 import org.json.JSONObject
@@ -113,6 +114,37 @@ object DownloadCounts {
         } catch (_: Exception) {
             null
         }
+    }
+
+    /**
+     * Record one completed download, exactly once per (app, version).
+     * The ONLY recording path since v1.5.2: AppDownloader
+     * .finalizeCompletion() (receiver, foreground and background
+     * alike) calls this, never recordDownload() directly. The flag
+     * lives in the "downloads" prefs next to the download state and
+     * is committed — durable — BEFORE the POST fires, so a second
+     * delivery of the same completion broadcast, or a state
+     * reconciliation that also observes COMPLETE, can never count
+     * the same download twice. A retry of the same version (fresh
+     * download after a failed validation) shares the flag, so it
+     * still counts once; a NEW versionCode gets a new flag and
+     * counts again, as it should.
+     */
+    @Synchronized
+    fun recordDownloadOnce(context: Context, appId: String, versionCode: Long) {
+        if (appId == SelfUpdate.STORE_ID) return
+        if (versionCode <= 0) {
+            // No version to key the flag on: fall back to the plain
+            // record (best-effort, as before) rather than dropping
+            // the count entirely.
+            recordDownload(appId)
+            return
+        }
+        val prefs = context.getSharedPreferences("downloads", Context.MODE_PRIVATE)
+        val key = "counted_${appId}_$versionCode"
+        if (prefs.getBoolean(key, false)) return
+        prefs.edit().putBoolean(key, true).commit()
+        recordDownload(appId)
     }
 
     /**

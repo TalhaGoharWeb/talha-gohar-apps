@@ -3,6 +3,14 @@
 
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <!-- v1.5.2: lets the store post the "download complete — tap to
+         install" notification. Android 13+ asks this at runtime; the
+         store does NOT request it (no runtime-permission flow exists
+         in the app) — when it is not granted, no notification is
+         posted and reopening the store shows Install instead. The
+         download itself never depends on it: DownloadManager's own
+         progress notification is posted by the system. -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
 
     <!-- Lets the store check whether *Talha's own* apps are installed, so
          it can show Install / Update / Open correctly. No other packages
@@ -126,6 +134,20 @@
                 android:name="android.support.FILE_PROVIDER_PATHS"
                 android:resource="@xml/file_paths" />
         </provider>
+
+        <!-- v1.5.2: DownloadManager completion. Manifest-registered
+             so the system wakes the store for it even when the app
+             was swiped away or killed — without this, a download
+             started and then abandoned would finish silently with no
+             count and no "tap to install". Exported: the broadcast
+             comes from the system DownloadManager. -->
+        <receiver
+            android:name=".DownloadCompleteReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.app.DownloadManager.ACTION_DOWNLOAD_COMPLETE" />
+            </intent-filter>
+        </receiver>
 
     </application>
 </manifest>

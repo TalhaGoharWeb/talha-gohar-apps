@@ -801,19 +801,10 @@ class MainActivity : AppCompatActivity() {
                 b.downloadProgress.isIndeterminate = true
             }
             b.downloadControls.visibility = View.VISIBLE
-            b.downloadPauseButton.text = if (state == AppState.PAUSED) {
-                getString(R.string.resume_download)
-            } else {
-                getString(R.string.pause_download)
-            }
-            b.downloadPauseButton.setOnClickListener {
-                if (StoreActions.stateFor(this, app) == AppState.PAUSED) {
-                    StoreActions.resumeDownload(this, app)
-                } else {
-                    StoreActions.pauseDownload(this, app)
-                }
-                refreshList()
-            }
+            // No Pause button since v1.5.2: DownloadManager has no
+            // pause API. Cancel is the only in-flight control; a
+            // legacy PAUSED download (v1.5.1 or earlier) is resumed
+            // from the row's main action button instead.
             b.downloadCancelButton.setOnClickListener {
                 StoreActions.cancelDownload(this, app)
                 refreshList()

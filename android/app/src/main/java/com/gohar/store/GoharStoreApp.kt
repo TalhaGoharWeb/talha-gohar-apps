@@ -1,9 +1,11 @@
 package com.gohar.store
 
+import android.app.Activity
 import android.app.Application
 import android.content.Context
 import android.content.pm.PackageManager
 import android.os.Build
+import android.os.Bundle
 import androidx.appcompat.app.AppCompatDelegate
 import java.io.File
 import java.io.PrintWriter
@@ -26,6 +28,20 @@ class GoharStoreApp : Application() {
 
     companion object {
         const val CRASH_REPORT_FILE = "crash-report.txt"
+
+        /** True while any store Activity is resumed (v1.5.2). The
+         * completion receiver reads this to decide whether the
+         * "download complete" notification is needed: when the user
+         * is looking at the store, the list/detail screens already
+         * show Install, so the notification would be noise. It is a
+         * plain in-memory flag on purpose — a process started fresh
+         * just to deliver the broadcast has no resumed Activity, so
+         * it correctly reads false and the notification is posted. */
+        @Volatile
+        var isAppForeground = false
+            private set
+
+        private var resumedActivities = 0
 
         /** Drawer theme switch (I-4.0.8): the choice lives in the "ui"
          * prefs, key "theme_mode"; default "system" keeps the current
@@ -58,6 +74,31 @@ class GoharStoreApp : Application() {
         // Apply the saved drawer theme choice before any Activity
         // starts, so the first screen already uses it (I-4.0.8).
         applySavedThemeMode(this)
+        // Foreground tracking for the download-complete notification
+        // (v1.5.2): see isAppForeground above.
+        registerActivityLifecycleCallbacks(object : ActivityLifecycleCallbacks {
+            override fun onActivityResumed(activity: Activity) {
+                resumedActivities++
+                isAppForeground = true
+            }
+
+            override fun onActivityPaused(activity: Activity) {
+                resumedActivities--
+                if (resumedActivities <= 0) {
+                    resumedActivities = 0
+                    isAppForeground = false
+                }
+            }
+
+            override fun onActivityCreated(activity: Activity, savedInstanceState: Bundle?) {}
+            override fun onActivityStarted(activity: Activity) {}
+            override fun onActivityStopped(activity: Activity) {}
+            override fun onActivitySaveInstanceState(activity: Activity, outState: Bundle) {}
+            override fun onActivityDestroyed(activity: Activity) {}
+        })
+        // The downloads notification channel, created early so the
+        // completion receiver never posts into a missing channel.
+        DownloadNotifications.ensureChannel(this)
         val previousHandler = Thread.getDefaultUncaughtExceptionHandler()
         Thread.setDefaultUncaughtExceptionHandler { thread, throwable ->
             try {
