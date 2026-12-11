@@ -47,6 +47,12 @@ class MainActivity : AppCompatActivity() {
     private var query: String = ""
     private var category: String = ""
     private var tab: Tab = Tab.DISCOVER
+    /** App Links deep link (v1.5.3): the ?app=<id> from a web store
+     * link, held until the catalogue has loaded — onCreate fires
+     * reload() async, so the id may arrive before the catalogue
+     * exists. Cleared once the catalogue is loaded and the link has
+     * been decided (opened, or ignored as unknown). */
+    private var pendingDeepLinkAppId: String? = null
 
     /** List sort (v1.5.0). STORE_ORDER is the catalogue's own curated
      * order and the default — upgrading changes nothing until the
@@ -292,6 +298,50 @@ class MainActivity : AppCompatActivity() {
         }
 
         reload()
+        // App Links (v1.5.3): a web store link
+        // https://talhagoharapps.pages.dev/?app=<id> lands here.
+        handleDeepLink(intent)
+    }
+
+    /** App Links (v1.5.3): MainActivity is singleTop, so a link
+     * tapped while the app is already running arrives here instead
+     * of creating a second MainActivity. */
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        setIntent(intent)
+        handleDeepLink(intent)
+    }
+
+    /** App Links (v1.5.3): open the linked app's detail page. Only
+     * ACTION_VIEW intents carry a link; anything else is ignored.
+     * An unknown ?app= id is ignored silently — never a crash, never
+     * an error screen. When the catalogue has not loaded yet, the id
+     * waits in pendingDeepLinkAppId for the reload() callback. */
+    private fun handleDeepLink(intent: Intent) {
+        if (intent.action != Intent.ACTION_VIEW) return
+        val appId = intent.data?.getQueryParameter("app")?.trim().orEmpty()
+        if (appId.isEmpty()) return
+        if (catalog.apps.isEmpty()) {
+            pendingDeepLinkAppId = appId
+        } else {
+            openDeepLinkIfKnown(appId)
+        }
+    }
+
+    private fun openDeepLinkIfKnown(appId: String) {
+        val app = catalog.apps.firstOrNull { it.id == appId } ?: return
+        openDetail(app)
+    }
+
+    /** Called from the reload() callback once the catalogue has
+     * landed: decide the pending deep link now. If the catalogue is
+     * still empty (load failed entirely), keep waiting — the id is
+     * only dropped once a real catalogue exists to judge it against. */
+    private fun maybeOpenPendingDeepLink() {
+        val appId = pendingDeepLinkAppId ?: return
+        if (catalog.apps.isEmpty()) return
+        pendingDeepLinkAppId = null
+        openDeepLinkIfKnown(appId)
     }
 
     /** If the previous launch crashed, show the report the global
@@ -530,6 +580,7 @@ class MainActivity : AppCompatActivity() {
             }
             buildChips()
             refreshList()
+            maybeOpenPendingDeepLink()
             // Download counter (v1.4.7): fetch all counts once per
             // catalogue load; DetailActivity reads the cache. A
             // cached map answers with no network, so this is cheap

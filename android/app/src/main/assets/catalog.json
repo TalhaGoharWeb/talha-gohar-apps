@@ -417,7 +417,7 @@
           "comingSoonUr": null
     },
     {
-      "apkUrl": "https:\/\/pub-17ed341908884a34a96da28d59eaddf8.r2.dev/mizan-as-sarf-v1.0.8-release.apk",
+      "apkUrl": "https:\/\/pub-17ed341908884a34a96da28d59eaddf8.r2.dev/mizan-as-sarf-v1.0.7-release.apk",
       "category": "Education",
       "categoryUr": "تعلیم",
       "comingSoonUr": null,
@@ -443,16 +443,16 @@
         "https:\/\/raw.githubusercontent.com/TalhaGoharWeb/talha-gohar-apps/main/screenshots/mizan-as-sarf/06-qawaid.jpg",
         "https:\/\/raw.githubusercontent.com/TalhaGoharWeb/talha-gohar-apps/main/screenshots/mizan-as-sarf/07-settings.jpg"
       ],
-      "sizeBytes": 68785163,
+      "sizeBytes": 68112300,
       "tagline": "Arabic morphology, fully conjugated — offline.",
       "taglineUr": "عربی صرف، مکمل گردان — آف لائن۔",
-      "versionCode": 9,
-      "versionName": "1.0.8",
+      "versionCode": 8,
+      "versionName": "1.0.7",
       "whatsNew": [
-        "35 sarf rules are now in the app — Rule 04 valid alternative forms, Rule 32, several engine error fixes, and standardised masdar spelling."
+        "AppBar title always visible, and masadir now sync daily from the server — new content arrives automatically when online, old content keeps working offline."
       ],
       "whatsNewUr": [
-        "۳۵ صرفی قواعد اب ایپ میں ہیں — قاعدہ ۴ کی جائز صورتیں، قاعدہ ۳۲، انجن کی کئی غلطیوں کی درستی، اور مصادر کی معیاری املا۔"
+        "ایپ بار کا عنوان اب ہمیشہ نظر آتا ہے، اور مصادر اب سرور سے روزانہ تازہ ہوتے ہیں — انٹرنیٹ ہو تو نیا مواد خود آ جاتا ہے، ورنہ پرانا مواد ویسے ہی چلتا ہے۔"
       ]
     },
     {
@@ -531,5 +531,5 @@
   "catalogVersion": 1,
   "storeName": "Talha Gohar Apps",
   "tagline": "Free apps by Muhammad Talha Bin Fareed.",
-  "updated": "2026-12-09"
+  "updated": "2026-12-05"
 }

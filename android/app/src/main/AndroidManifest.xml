@@ -71,10 +71,31 @@
             android:name=".MainActivity"
             android:exported="true"
             android:label="@string/app_name"
+            android:launchMode="singleTop"
             android:theme="@style/Theme.GoharStore.Splash">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!-- v1.5.3: App Links — a web store link
+                 https://talhagoharapps.pages.dev/?app=<id> opens the
+                 store app directly on that app's detail page. autoVerify
+                 makes Android verify the link against the site's
+                 .well-known/assetlinks.json (package com.gohar.store)
+                 at install time, so the link opens the app instead of
+                 the browser. pathPrefix "/" covers the root URL — the
+                 query (?app=...) is not part of path matching. singleTop
+                 (above) delivers a link tapped while the app is already
+                 running via onNewIntent instead of stacking a second
+                 MainActivity. -->
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data
+                    android:scheme="https"
+                    android:host="talhagoharapps.pages.dev"
+                    android:pathPrefix="/" />
             </intent-filter>
         </activity>
 
